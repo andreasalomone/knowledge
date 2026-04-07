@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local — Lean Canvas</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        bg: '#000000',
+                        panel: '#111111',
+                        border: '#2a2a2a',
+                        dim: '#a1a1aa',
+                        yc: '#f26522'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+            color: #f4f4f5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .canvas-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(2, minmax(280px, auto));
+            gap: 16px;
+        }
+        
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .col-span-2 { grid-column: span 2; }
+        .row-span-2 { grid-row: span 2; }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-10 font-sans bg-bg text-white">
+
+    <!-- Header Section -->
+    <header class="max-w-[1400px] mx-auto mb-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-border">
+            <div class="max-w-3xl">
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-4 h-4 bg-yc rounded-sm"></div>
+                    <span class="text-yc font-bold tracking-tight uppercase text-sm">LOCAL</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-4">
+                    Software-only food delivery for Tier 3/4 towns, fueled by a tokenized affiliate network.
+                </h1>
+                <p class="text-dim text-lg leading-relaxed max-w-2xl">
+                    We eliminate the 30% aggregator tax. By dropping the rider logistics and taking a flat 5% fee, we make delivery profitable for small-town restaurants, using our $LOCAL token economics for zero-CAC viral growth.
+                </p>
+            </div>
+            
+            <!-- Quick metrics overview -->
+            <div class="flex flex-row md:flex-col gap-4 text-sm text-dim bg-panel border-2 border-border p-5 rounded-xl whitespace-nowrap">
+                <div class="flex items-center justify-between gap-8">
+                    <span class="font-medium text-gray-400">Target Market</span>
+                    <strong class="text-white text-base">ITA Tier 3/4 (5k-30k)</strong>
+                </div>
+                <div class="flex items-center justify-between gap-8">
+                    <span class="font-medium text-gray-400">Take Rate</span>
+                    <strong class="text-white text-base">5% Flat</strong>
+                </div>
+                <div class="flex items-center justify-between gap-8">
+                    <span class="font-medium text-gray-400">EBITDA Margin</span>
+                    <strong class="text-green-500 text-base">70-75% @ scale</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Lean Canvas Layout -->
+    <main class="max-w-[1400px] mx-auto">
+        <div class="canvas-grid min-h-[550px]">
+            
+            <!-- 1. PROBLEM -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col row-span-2 hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">1. Problem</span>
+                </div>
+                <div class="flex-grow space-y-6">
+                    <div>
+                        <h3 class="text-white font-bold text-base mb-2">Margin Destruction</h3>
+                        <p class="text-dim text-sm leading-relaxed">Incumbents (Glovo, JustEat) charge 30%+ commissions, completely killing margins for small-town merchants.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold text-base mb-2">Logistics Disconnect</h3>
+                        <p class="text-dim text-sm leading-relaxed">Heavy logistics platforms cannot survive in low-density towns (5k-30k pop.), leaving the market severely underserved.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold text-base mb-2">Data Gating</h3>
+                        <p class="text-dim text-sm leading-relaxed">Aggregators own the customer data, preventing merchants from building direct retention.</p>
+                    </div>
+                </div>
+                <div class="pt-5 mt-5 border-t border-border">
+                    <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-2">Existing Alternatives</span>
+                    <p class="text-xs text-dim">Phone/WhatsApp (clunky, manual errors, no payments). Proprietary websites (no distribution).</p>
+                </div>
+            </div>
+
+            <!-- 4. SOLUTION -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">4. Solution</span>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex gap-3">
+                        <span class="text-white font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">Zero-Rider Software:</strong> Provide the digital storefront; the restaurant handles their own staff delivery. No massive OPEX.</div>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-white font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">5-Minute Onboarding:</strong> Integration with Firecrawl + Gemini AI extracts menus instantly from Instagram/Web.</div>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-white font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">All-in-One Kiosk:</strong> Expands beyond food into generic local services (plumbers, osteopaths, classifieds).</div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 3. UNIQUE VALUE PROP -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col row-span-2 relative hover:border-green-500/50 transition-colors group">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">3. Unique Value Proposition</span>
+                </div>
+                
+                <div class="flex flex-col justify-center flex-grow text-center px-2">
+                    <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4 leading-tight group-hover:text-green-400 transition-colors">
+                        "The Shopify meets Robinhood for Tier-3 Italy."
+                    </h2>
+                    <p class="text-sm font-medium text-white mb-6 p-3 bg-white/5 rounded-lg border border-white/10">
+                        L'economia del tuo paese, nelle tue mani.
+                    </p>
+                    <p class="text-sm text-dim leading-relaxed">
+                        An integrated, community-owned ordering platform featuring an embedded token ($LOCAL) that turns every user into a financially-incentivized stakeholder, reducing merchant fees by 80%.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 9. UNFAIR ADVANTAGE -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">9. Unfair Advantage</span>
+                </div>
+                <div class="space-y-5">
+                    <div>
+                        <h3 class="text-yc font-bold text-sm mb-1">The Ambassador Loop</h3>
+                        <p class="text-sm text-dim leading-relaxed">Any user can onboard a merchant and earn a perpetual 1% revenue share. This decentralized sales force builds an unassailable moat with zero upfront CAC.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-yc font-bold text-sm mb-1">Micro-Market Scalability</h3>
+                        <p class="text-sm text-dim leading-relaxed">Having stripped out rider logistics, our unit economics work flawlessly in 5,000-person towns where traditional aggregators go bankrupt.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. CUSTOMER SEGMENTS -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col row-span-2 hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">2. Customer Segments</span>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-3 border-b border-border/50 pb-2">B2C (Consumers)</h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <strong class="text-white text-sm block mb-1">Digital Bridge (Age 24-32)</strong>
+                            <p class="text-xs text-dim leading-relaxed">Seeks passive side-income via $LOCAL.</p>
+                        </li>
+                        <li>
+                            <strong class="text-white text-sm block mb-1">Convenience Buyers (Age 35-48)</strong>
+                            <p class="text-xs text-dim leading-relaxed">Overwhelmed parents relying on conversational UI.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-3 border-b border-border/50 pb-2">B2B (Merchants)</h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <strong class="text-white text-sm block mb-1">Traditional Restaurateurs</strong>
+                            <p class="text-xs text-dim leading-relaxed">Seeking relief from predatory 30% take rates.</p>
+                        </li>
+                        <li>
+                            <strong class="text-white text-sm block mb-1">Solo Service Providers</strong>
+                            <p class="text-xs text-dim leading-relaxed">Needing a digital booking presence without upfront SaaS fees.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 8. KEY METRICS -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">8. Key Metrics</span>
+                </div>
+                <div class="grid grid-cols-2 gap-4 mt-2">
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-1">Target AOV</span>
+                        <strong class="text-xl text-white">€25.00</strong>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-1">Break-even</span>
+                        <strong class="text-xl text-white">~50 orders/mo</strong>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-1">Service Fee</span>
+                        <strong class="text-xl text-white">€0.67</strong>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-1">Pool Outflow Max</span>
+                        <strong class="text-xl text-white">1.5%</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. CHANNELS -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">5. Channels</span>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex gap-3">
+                        <span class="text-yc font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">Decentralized Sales (B2B):</strong> Users canvas local businesses incentivized by 1% lifetime GMV.</div>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-yc font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">Viral Invites (B2C):</strong> 0.6% L1 + 0.3% L2 $LOCAL credits turn users into aggressive growth loops.</div>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-yc font-bold mt-0.5">•</span>
+                        <div class="text-sm text-dim leading-relaxed"><strong class="text-white">Hyper-Local Ground Game:</strong> physical QR codes inside the restaurant properties.</div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+
+        <!-- Economic Engine (Cost & Revenue) -->
+        <div class="bottom-grid">
+            
+            <!-- 7. COST STRUCTURE -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">7. Cost Structure</span>
+                </div>
+                <div class="flex flex-col gap-6 md:flex-row md:justify-between">
+                    <div class="flex-1">
+                        <span class="text-[10px] uppercase tracking-widest text-white font-bold block mb-3 opacity-80">Variable / Ecosystem</span>
+                        <ul class="space-y-2">
+                            <li class="flex items-start gap-2 text-sm text-dim"><strong class="text-white">• $LOCAL Rewards Pool:</strong> Max 1.5% of order value distributed to affiliates.</li>
+                            <li class="flex items-start gap-2 text-sm text-dim"><strong class="text-white">• Stripe Payment Fees:</strong> 100% absorbed by end-user via service fee.</li>
+                        </ul>
+                    </div>
+                    <div class="flex-1 md:border-l md:border-border md:pl-6">
+                        <span class="text-[10px] uppercase tracking-widest text-white font-bold block mb-3 opacity-80">Fixed / Infra</span>
+                        <ul class="space-y-1">
+                            <li class="text-sm text-dim">• Supabase & DB Infra</li>
+                            <li class="text-sm text-dim">• AI Extractions (Firecrawl/Gemini)</li>
+                            <li class="text-sm text-dim">• EAS Build CI/CD</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. REVENUE STREAMS -->
+            <div class="bg-panel border-2 border-border rounded-xl p-6 flex flex-col hover:border-gray-600 transition-colors">
+                <div class="flex items-center justify-between mb-5 pb-3 border-b border-border">
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">6. Revenue Streams</span>
+                    <span class="bg-green-500/10 text-green-400 border border-green-500/20 px-2 py-1 rounded text-xs font-bold">75% Gross Margin</span>
+                </div>
+                
+                <div class="flex flex-col gap-4 flex-grow justify-center">
+                    <div class="flex items-center justify-between pb-4 border-b border-border/50">
+                        <div>
+                            <h3 class="text-white font-bold text-base mb-1">Merchant Commission</h3>
+                            <p class="text-xs text-dim">Flat rate applied to menu price.</p>
+                        </div>
+                        <div class="text-2xl font-bold text-white tracking-tight">5.0%</div>
+                    </div>
+                    
+                    <div class="flex justify-between items-start gap-4 pt-2">
+                         <div class="flex-1">
+                             <h4 class="text-sm font-bold text-white mb-2">Consumer Service Fee</h4>
+                             <p class="text-xs text-dim leading-relaxed">Fixed <strong class="text-white">€0.67</strong> per digital order to strictly offset 1.5% + 0.25c Stripe card processing base costs.</p>
+                         </div>
+                         <div class="flex-1 pl-4 border-l border-border/50">
+                            <h4 class="text-sm font-bold text-white mb-2">Net Platform Revenue</h4>
+                            <p class="text-xs text-dim leading-relaxed"><strong class="text-green-400">3.5%</strong> clear margin securely retained after maxxing out 1.5% community payouts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="max-w-[1400px] mx-auto mt-12 mb-8 text-center opacity-40 hover:opacity-100 transition-opacity">
+        <p class="text-[10px] uppercase tracking-widest text-white font-bold">
+            Local Operating System &bull; Confidential Canvas
+        </p>
+    </footer>
+
+</body>
+</html>

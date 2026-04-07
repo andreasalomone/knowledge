@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local — Economic Flywheel & Unit Economics</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        bg: '#000000',
+                        panel: '#111111',
+                        border: '#2a2a2a',
+                        dim: '#a1a1aa',
+                        accent: '#22c55e', // Success green
+                        yc: '#f26522'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+            color: #f4f4f5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .metric-card {
+            background-color: #111111;
+            border: 2px solid #2a2a2a;
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.2s ease;
+        }
+
+        .metric-card:hover {
+            border-color: #404040;
+        }
+
+        .flywheel-step {
+            position: relative;
+            padding-left: 24px;
+            border-left: 2px solid #2a2a2a;
+        }
+
+        .flywheel-step::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #22c55e;
+            border: 2px solid #000000;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(34, 197, 94, 0) 100%);
+            border: 1px solid rgba(34, 197, 94, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-10 font-sans">
+
+    <!-- Header Section -->
+    <header class="max-w-6xl mx-auto mb-12">
+        <div class="flex items-center gap-3 mb-4">
+            <div class="w-4 h-4 bg-yc rounded-sm"></div>
+            <span class="text-yc font-bold tracking-tight uppercase text-xs">Financial Model</span>
+        </div>
+        <h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-4">
+            Unit Economics & The $LOCAL Flywheel
+        </h1>
+        <p class="text-dim text-lg max-w-3xl">
+            Proving the scalability of the "Zero-Rider" model in Tier-3 markets. How we turn high gross margins into a self-accelerating local economy.
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Left Column: Unit Economics (The Math) -->
+        <div class="lg:col-span-2 space-y-6">
+            <h2 class="text-xs uppercase tracking-[0.2em] text-gray-500 font-bold mb-4">Core Unit Economics (AOV €25.00)</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Platform Revenue -->
+                <div class="metric-card">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Revenue Flow</span>
+                        <span class="bg-accent/10 text-accent text-[10px] px-2 py-1 rounded font-bold">INFLOW</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-end border-b border-border pb-2">
+                            <span class="text-sm text-dim">Commission (5%)</span>
+                            <span class="text-xl font-bold text-white">€1.25</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-border pb-2">
+                            <span class="text-sm text-dim">Service Fee (Fixed)</span>
+                            <span class="text-xl font-bold text-white">€0.67</span>
+                        </div>
+                        <div class="flex justify-between items-end pt-2">
+                            <span class="text-sm font-bold text-white">Gross Rev / Order</span>
+                            <span class="text-2xl font-bold text-accent">€1.92</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platform Costs -->
+                <div class="metric-card">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Cost Distribution</span>
+                        <span class="bg-red-500/10 text-red-400 text-[10px] px-2 py-1 rounded font-bold">OUTFLOW</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-end border-b border-border pb-2">
+                            <span class="text-sm text-dim">Stripe Processing</span>
+                            <span class="text-xl font-bold text-white">€0.62</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-border pb-2">
+                            <span class="text-sm text-dim">$LOCAL Rewards (Max)</span>
+                            <span class="text-xl font-bold text-white">€0.37</span>
+                        </div>
+                        <div class="flex justify-between items-end pt-2">
+                            <span class="text-sm font-bold text-white">Variable Cost</span>
+                            <span class="text-2xl font-bold text-white">€0.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Net Profitability Section -->
+            <div class="metric-card highlight-box">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="text-center md:text-left">
+                        <span class="text-[10px] uppercase tracking-widest text-accent font-bold block mb-1">Bottom Line Portfolio</span>
+                        <h3 class="text-3xl font-bold text-white leading-none">Net Contribution <span class="text-accent">€0.93</span></h3>
+                        <p class="text-xs text-dim mt-2 tracking-wide">Per order margin after all ecosystem rewards and payment costs.</p>
+                    </div>
+                    <div class="h-16 w-px bg-border hidden md:block"></div>
+                    <div class="text-center">
+                        <span class="text-4xl font-bold text-white">75%</span>
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Gross Margin</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scalability Projection -->
+            <div class="metric-card">
+                <span class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block mb-6">Operational Break-Even (Tier-3 Town)</span>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div>
+                        <span class="text-2xl font-bold text-white">50</span>
+                        <span class="text-[10px] uppercase tracking-widest border-t border-border mt-1 pt-1 text-dim block">Orders / Mo</span>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-white">47%</span>
+                        <span class="text-[10px] uppercase tracking-widest border-t border-border mt-1 pt-1 text-dim block">EBITDA @ 100/mo</span>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-accent">63%</span>
+                        <span class="text-[10px] uppercase tracking-widest border-t border-border mt-1 pt-1 text-dim block">EBITDA @ 500/mo</span>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-white">€1.1k</span>
+                        <span class="text-[10px] uppercase tracking-widest border-t border-border mt-1 pt-1 text-dim block">Net @ 1k/mo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: The Flywheel (The Strategy) -->
+        <div class="space-y-6">
+            <h2 class="text-xs uppercase tracking-[0.2em] text-gray-500 font-bold mb-4">The $LOCAL Flywheel</h2>
+            
+            <div class="metric-card border-accent/20 bg-accent/5">
+                <div class="space-y-12 py-4">
+                    <!-- Step 1 -->
+                    <div class="flywheel-step">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Lower Merchant Fees</h4>
+                        <p class="text-xs text-dim leading-relaxed">By removing rider costs, we offer a flat 5% fee vs 30%. This attracts 100% of local "High-Alpha" merchants (Traditionalists & Ritualists).</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flywheel-step">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Merchant Supply Growth</h4>
+                        <p class="text-xs text-dim leading-relaxed">Better selection drives consumer traffic. 5-min AI onboarding ensures infinite variety with zero sales overhead.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flywheel-step">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">$LOCAL Token Issuance</h4>
+                        <p class="text-xs text-dim leading-relaxed">Transactions generate $LOCAL credits for L1/L2 referrers. Users now have "skin in the game" for every order placed in town.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="flywheel-step">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Viral Demand Loop</h4>
+                        <p class="text-xs text-dim leading-relaxed">Accrued $LOCAL forces repeat orders (retention) and motivates aggressive peer-referrals (acquisition), creating a self-sustaining local economy.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 rounded-lg bg-black/50 border border-border">
+                    <p class="text-[10px] text-accent font-bold uppercase tracking-widest mb-2">The Moat</p>
+                    <p class="text-xs text-white leading-relaxed">Once a town's Social Network is mapped to $LOCAL referral chains, a competitor must not only replicate the app, but buy out the community's accumulated equity.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto mt-16 mb-8 flex items-center justify-between opacity-40">
+        <p class="text-[10px] uppercase tracking-widest text-white font-bold">Local Strategy Doc</p>
+        <div class="flex gap-4">
+            <span class="text-[10px] text-dim font-bold">CONFIDENTIAL</span>
+            <span class="text-[10px] text-dim font-bold">V 2.1.0</span>
+        </div>
+    </footer>
+
+</body>
+</html>

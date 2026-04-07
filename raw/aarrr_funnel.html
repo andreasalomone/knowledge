@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local — AARRR Growth Funnel</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        bg: '#000000',
+                        panel: '#111111',
+                        border: '#2a2a2a',
+                        dim: '#a1a1aa',
+                        /* Funnel Colors */
+                        acq: '#3b82f6', // Blue
+                        act: '#8b5cf6', // Purple
+                        ret: '#ec4899', // Pink
+                        ref: '#f59e0b', // Amber
+                        rev: '#10b981', // Emerald
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+            color: #f4f4f5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .funnel-card {
+            background-color: #111111;
+            border: 2px solid #2a2a2a;
+            border-radius: 16px;
+            transition: all 0.2s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .funnel-card:hover {
+            transform: translateY(-2px);
+            border-color: #404040;
+        }
+        
+        .connector-line {
+            width: 2px;
+            height: 24px;
+            background: linear-gradient(to bottom, #2a2a2a, transparent);
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-10 font-sans bg-bg text-white">
+
+    <!-- Header Section -->
+    <header class="max-w-5xl mx-auto mb-10 text-center">
+        <div class="inline-flex items-center gap-2 mb-4 px-3 py-1 bg-white/5 border border-white/10 rounded-full">
+            <div class="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></div>
+            <span class="text-[10px] uppercase tracking-widest text-gray-400 font-bold">Growth Architecture</span>
+        </div>
+        <h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-4">
+            AARRR Pirate Funnel
+        </h1>
+        <p class="text-dim text-base max-w-2xl mx-auto">
+            How Local acquires, activates, and monetizes a Tier-3 municipality ecosystem via hyper-local network effects and $LOCAL token incentives.
+        </p>
+    </header>
+
+    <!-- Funnel Layout -->
+    <main class="max-w-4xl mx-auto space-y-4">
+        
+        <!-- 1. ACQUISITION -->
+        <div class="funnel-card p-6 flex flex-col md:flex-row gap-6 items-start group hover:border-[#3b82f6]/50">
+            <div class="flex-shrink-0 w-24 h-24 rounded-full bg-[#3b82f6]/10 border border-[#3b82f6]/30 flex flex-col items-center justify-center">
+                <span class="text-xs uppercase tracking-widest text-[#3b82f6] font-bold">Step 1</span>
+                <span class="text-2xl font-bold text-white">Acq.</span>
+            </div>
+            <div class="flex-grow">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xl font-bold text-white group-hover:text-[#3b82f6] transition-colors">Acquisition</h2>
+                    <span class="text-[10px] uppercase tracking-widest font-bold bg-[#3b82f6]/10 text-[#3b82f6] px-2 py-1 rounded">How do users find us?</span>
+                </div>
+                <p class="text-sm text-dim leading-relaxed mb-4">
+                    Zero-paid CAC strategy. We rely entirely on decentralized, financially-incentivized ground games targeting isolated Tier-3/4 towns (5k-30k pop.).
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">B2B Strategy</span>
+                        <strong class="text-sm text-white block">Ambassador Hunts</strong>
+                        <span class="text-xs text-dim mt-1 block">Local users pitch restaurants to claim their 1% lifetime GMV share. We don't hire salespeople.</span>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">B2C Strategy</span>
+                        <strong class="text-sm text-white block">Hyper-Local QR & Virality</strong>
+                        <span class="text-xs text-dim mt-1 block">Restaurants distribute table QR codes. Early adopters invite friends for 0.6% L1 / 0.3% L2 $LOCAL rewards.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="connector-line"></div>
+
+        <!-- 2. ACTIVATION -->
+        <div class="funnel-card p-6 flex flex-col md:flex-row gap-6 items-start group hover:border-[#8b5cf6]/50">
+            <div class="flex-shrink-0 w-24 h-24 rounded-full bg-[#8b5cf6]/10 border border-[#8b5cf6]/30 flex flex-col items-center justify-center">
+                <span class="text-xs uppercase tracking-widest text-[#8b5cf6] font-bold">Step 2</span>
+                <span class="text-2xl font-bold text-white">Act.</span>
+            </div>
+            <div class="flex-grow">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xl font-bold text-white group-hover:text-[#8b5cf6] transition-colors">Activation</h2>
+                    <span class="text-[10px] uppercase tracking-widest font-bold bg-[#8b5cf6]/10 text-[#8b5cf6] px-2 py-1 rounded">Do they have a great first experience?</span>
+                </div>
+                <p class="text-sm text-dim leading-relaxed mb-4">
+                    Removing friction across both supply and demand sides. We operate a "Deferred Auth" consumer app and an AI-driven "Zero-Touch" merchant onboarding.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">Consumer "AHA" Moment</span>
+                        <strong class="text-sm text-white block">Conversational UI + Deferred Auth</strong>
+                        <span class="text-xs text-dim mt-1 block">Users are asked "In quanti siete?" immediately. No login walls to browse menus. Sign-up happens only at checkout.</span>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">Merchant "AHA" Moment</span>
+                        <strong class="text-sm text-white block">5-Min AI Menu Ingestion</strong>
+                        <span class="text-xs text-dim mt-1 block">Restaurants paste their Instagram link. Firecrawl + Gemini parses the items, creating their digital storefront instantly without manual entry.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="connector-line"></div>
+
+        <!-- 3. RETENTION -->
+        <div class="funnel-card p-6 flex flex-col md:flex-row gap-6 items-start group hover:border-[#ec4899]/50">
+            <div class="flex-shrink-0 w-24 h-24 rounded-full bg-[#ec4899]/10 border border-[#ec4899]/30 flex flex-col items-center justify-center">
+                <span class="text-xs uppercase tracking-widest text-[#ec4899] font-bold">Step 3</span>
+                <span class="text-2xl font-bold text-white">Ret.</span>
+            </div>
+            <div class="flex-grow">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xl font-bold text-white group-hover:text-[#ec4899] transition-colors">Retention</h2>
+                    <span class="text-[10px] uppercase tracking-widest font-bold bg-[#ec4899]/10 text-[#ec4899] px-2 py-1 rounded">Do they come back?</span>
+                </div>
+                <p class="text-sm text-dim leading-relaxed mb-4">
+                    High switching costs for both sides. The platform actively locks users into the ecosystem by aligning their financial incentives with the application's usage.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">Consumer Stickiness</span>
+                        <strong class="text-sm text-white block">$LOCAL Accrual + Impact Metric</strong>
+                        <span class="text-xs text-dim mt-1 block">$LOCAL (100 = €1) forces repeat orders to spend balances. The "Money kept in local economy" metric creates tribal loyalty vs Amazon/Glovo.</span>
+                    </div>
+                    <div class="bg-black/50 p-3 rounded-lg border border-border">
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold block mb-1">Merchant Stickiness</span>
+                        <strong class="text-sm text-white block">Unbeatable Margin & Data Ownership</strong>
+                        <span class="text-xs text-dim mt-1 block">5% commission vs 30%. In 5k-inhabitant towns, alternative networks don't exist. Plus, merchants own their customer data limits churn.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="connector-line"></div>
+
+        <!-- 4. REFERRAL -->
+        <div class="funnel-card p-6 flex flex-col md:flex-row gap-6 items-start group hover:border-[#f59e0b]/50">
+            <div class="flex-shrink-0 w-24 h-24 rounded-full bg-[#f59e0b]/10 border border-[#f59e0b]/30 flex flex-col items-center justify-center">
+                <span class="text-xs uppercase tracking-widest text-[#f59e0b] font-bold">Step 4</span>
+                <span class="text-2xl font-bold text-white">Ref.</span>
+            </div>
+            <div class="flex-grow">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xl font-bold text-white group-hover:text-[#f59e0b] transition-colors">Referral</h2>
+                    <span class="text-[10px] uppercase tracking-widest font-bold bg-[#f59e0b]/10 text-[#f59e0b] px-2 py-1 rounded">Do they tell others?</span>
+                </div>
+                <p class="text-sm text-dim leading-relaxed mb-4">
+                    Referral is not an afterthought; it is our core acquisition engine. Every single user is explicitly tokenized as a sales affiliate via the $LOCAL system.
+                </p>
+                <div class="bg-black/50 p-4 rounded-lg border border-border flex flex-col gap-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-dim"><strong class="text-white">L1 Connections:</strong> You invite Alice.</span>
+                        <span class="text-sm font-bold text-[#f59e0b]">You earn 0.6% on her orders forever.</span>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5">
+                        <span class="text-sm text-dim"><strong class="text-white">L2 Connections:</strong> Alice invites Bob.</span>
+                        <span class="text-sm font-bold text-[#f59e0b]">You earn 0.3% on his orders forever.</span>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-white/5">
+                        <span class="text-sm text-dim"><strong class="text-white">B2B Ambassadorship:</strong> You onboard Luigi's Pizza.</span>
+                        <span class="text-sm font-bold text-white bg-[#f59e0b]/20 px-2 py-1 rounded">1.0% of Luigi's Revenue forever.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="connector-line"></div>
+
+        <!-- 5. REVENUE -->
+        <div class="funnel-card p-6 flex flex-col md:flex-row gap-6 items-start group hover:border-[#10b981]/50">
+            <div class="flex-shrink-0 w-24 h-24 rounded-full bg-[#10b981]/10 border border-[#10b981]/30 flex flex-col items-center justify-center">
+                <span class="text-xs uppercase tracking-widest text-[#10b981] font-bold">Step 5</span>
+                <span class="text-2xl font-bold text-white">Rev.</span>
+            </div>
+            <div class="flex-grow">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xl font-bold text-white group-hover:text-[#10b981] transition-colors">Revenue</h2>
+                    <span class="text-[10px] uppercase tracking-widest font-bold bg-[#10b981]/10 text-[#10b981] px-2 py-1 rounded">How we make money</span>
+                </div>
+                <p class="text-sm text-dim leading-relaxed mb-4">
+                    High margin, low variable cost. Extracted efficiently through automated split-payments on Stripe Connect.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-black/50 p-4 rounded-lg border border-border">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Gross Commission</span>
+                            <span class="text-lg font-bold text-white">5.0%</span>
+                        </div>
+                        <span class="text-[10px] text-dim block mt-2 pt-2 border-t border-white/5">Max 1.5% distributed to Rewards Pool.<br>Platform Nets: <strong>3.5%</strong>.</span>
+                    </div>
+                    <div class="bg-black/50 p-4 rounded-lg border border-border">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Consumer Service Fee</span>
+                            <span class="text-lg font-bold text-white border border-[#10b981]/30 bg-[#10b981]/10 px-2 rounded">€0.67</span>
+                        </div>
+                        <span class="text-[10px] text-dim block mt-2 pt-2 border-t border-white/5">Strictly offsets Stripe processing baseline. Protects the core margin.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-4xl mx-auto mt-12 mb-8 text-center opacity-40 hover:opacity-100 transition-opacity">
+        <p class="text-[10px] uppercase tracking-widest text-white font-bold">
+            Local Operating System &bull; AARRR Architecture
+        </p>
+    </footer>
+
+</body>
+</html>

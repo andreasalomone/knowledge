@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local — Competitive Landscape & Positioning</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        bg: '#000000',
+                        panel: '#111111',
+                        border: '#2a2a2a',
+                        dim: '#a1a1aa',
+                        yc: '#f26522',
+                        local: '#22c55e'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+            color: #f4f4f5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .matrix-container {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background-color: #111111;
+            border: 2px solid #2a2a2a;
+            border-radius: 16px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+        }
+
+        .axis-label {
+            position: absolute;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #52525b;
+            padding: 8px;
+        }
+
+        .competitor-dot {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .competitor-marker {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #52525b;
+        }
+
+        .local-marker {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background-color: #22c55e;
+            box-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
+            z-index: 10;
+        }
+
+        .highlight-region {
+            background: rgba(34, 197, 94, 0.03);
+            border-bottom: 1px dashed rgba(34, 197, 94, 0.2);
+            border-left: 1px dashed rgba(34, 197, 94, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-10 font-sans">
+
+    <!-- Header -->
+    <header class="max-w-6xl mx-auto mb-10">
+        <div class="flex items-center gap-3 mb-4">
+            <div class="w-4 h-4 bg-yc rounded-sm"></div>
+            <span class="text-yc font-bold tracking-tight uppercase text-xs">Market Strategy</span>
+        </div>
+        <h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-4">
+            Competitive Positioning
+        </h1>
+        <p class="text-dim text-lg max-w-3xl">
+            Why aggregators fail in Tier-3 towns and why Local is the only viable infrastructure for the "Long Tail" of SME hyper-locality.
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-10">
+        
+        <!-- Left: The Matrix -->
+        <div class="lg:col-span-2">
+            <div class="matrix-container relative">
+                <!-- Quadrant BG Labels -->
+                <div class="absolute top-4 left-6 text-[10px] uppercase font-bold text-gray-700">Expensive / Low Density</div>
+                <div class="absolute top-4 right-6 text-[10px] text-right uppercase font-bold text-gray-700">Expensive / High Density</div>
+                <div class="absolute bottom-4 left-6 text-[10px] uppercase font-bold text-accent/40">Profitable / Low Density</div>
+                <div class="absolute bottom-4 right-6 text-[10px] text-right uppercase font-bold text-gray-700">Profitable / High Density</div>
+
+                <!-- Highlight Target Area -->
+                <div class="absolute bottom-0 left-0 w-1/2 h-1/2 highlight-region"></div>
+
+                <!-- Axes -->
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <div class="w-full h-px bg-border"></div>
+                    <div class="h-full w-px bg-border"></div>
+                </div>
+
+                <!-- X Axis Labels -->
+                <div class="axis-label bottom-0 right-0">High Commission (30%+)</div>
+                <div class="axis-label bottom-0 left-0">Low Commission (5%)</div>
+
+                <!-- Y Axis Labels -->
+                <div class="axis-label top-0 left-0 -rotate-90 origin-top-left ml-4">Small Towns (Tier 3/4)</div>
+                <div class="axis-label bottom-0 left-0 -rotate-90 origin-bottom-left px-8">Big Cities (Tier 1)</div>
+
+                <!-- Competitors -->
+                
+                <!-- Glovo / Uber / JustEat -->
+                <div class="competitor-dot" style="top: 80%; left: 85%;">
+                    <div class="competitor-marker"></div>
+                    <span class="text-[10px] font-bold text-dim">Glovo / JustEat</span>
+                </div>
+
+                <!-- WhatsApp / Phone -->
+                <div class="competitor-dot" style="top: 25%; left: 15%;">
+                    <div class="competitor-marker"></div>
+                    <span class="text-[10px] font-bold text-dim">WhatsApp / Phone</span>
+                </div>
+
+                <!-- Website Builders -->
+                <div class="competitor-dot" style="top: 20%; left: 35%;">
+                    <div class="competitor-marker"></div>
+                    <span class="text-[10px] font-bold text-dim">Shopify / Wix</span>
+                </div>
+
+                <!-- LOCAL -->
+                <div class="competitor-dot" style="top: 15%; left: 12%;">
+                    <div class="local-marker"></div>
+                    <span class="text-xs font-black text-white bg-accent px-2 py-0.5 rounded mt-1">LOCAL</span>
+                </div>
+            </div>
+
+            <div class="mt-6 flex gap-10">
+                <div class="flex-1">
+                    <h3 class="text-sm font-bold text-white mb-2">The Efficiency Gap</h3>
+                    <p class="text-xs text-dim leading-relaxed">Aggregators need high density to offset rider burn. In a 10k town, their logistics infra collapses. By offloading riders to merchants, we operate profitably where they cannot entry.</p>
+                </div>
+                <div class="flex-1">
+                    <h3 class="text-sm font-bold text-white mb-2">The Conversion Gap</h3>
+                    <p class="text-xs text-dim leading-relaxed">WhatsApp is "free" but has 0% discovery and high manual overhead. Local provides the SaaS efficiency of a big aggregator at the cost of a phone call.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Core Differentiators -->
+        <div class="space-y-4">
+            <h2 class="text-xs font-bold text-gray-500 uppercase tracking-widest pl-1">Key Differentiators</h2>
+            
+            <div class="bg-panel border-2 border-border p-5 rounded-xl">
+                <h4 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span> Zero Rider Model
+                </h4>
+                <p class="text-xs text-dim leading-relaxed">No delivery fleet management. No labor disputes. No idle cost burn. Pure high-margin software delivery.</p>
+            </div>
+
+            <div class="bg-panel border-2 border-border p-5 rounded-xl">
+                <h4 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span> Tokenized Virality
+                </h4>
+                <p class="text-xs text-dim leading-relaxed">Every consumer is an affiliate. $LOCAL rewards create a "Social Lock-in" that makes incumbent entry vertically impossible.</p>
+            </div>
+
+            <div class="bg-panel border-2 border-border p-5 rounded-xl">
+                <h4 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span> Instant Supply
+                </h4>
+                <p class="text-xs text-dim leading-relaxed">AI Menu Ingestion (Firecrawl/Gemini) allows us to clone a town's entire restaurant ecosystem into our app in a weekend.</p>
+            </div>
+
+            <div class="bg-panel border-2 border-border p-5 rounded-xl">
+                <h4 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span> Data Sovereignty
+                </h4>
+                <p class="text-xs text-dim leading-relaxed">We give the customer data back to the merchant. This builds the highest form of B2B loyalty in regional SME markets.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto mt-16 mb-8 text-center opacity-30">
+        <p class="text-[10px] uppercase tracking-widest font-bold tracking-tighter">Strategic Competitive Audit &bull; Not for Distribution</p>
+    </footer>
+
+</body>
+</html>
