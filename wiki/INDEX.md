@@ -6,7 +6,7 @@ updated: 2026-04-07
 
 # Wiki Index
 
-_Last updated: 2026-04-07 — 24 pages total_
+_Last updated: 2026-04-07 — 25 pages total_
 
 ## Entities
 
@@ -51,6 +51,7 @@ _Last updated: 2026-04-07 — 24 pages total_
 | Page | Summary | Date |
 |------|---------|------|
 | [[lean-canvas]] | Full lean canvas: customer segments, problem, solution, UVP, moat, channels, revenue, costs, key metrics | 2026-04-07 |
+| [[investor-pitch-sequoia]] | Marp investor pitch deck (Sequoia structure): 13 slides + 3 appendix slides, V4 canonical data | 2026-04-07 |
 
 ---
 

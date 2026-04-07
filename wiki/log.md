@@ -14,6 +14,14 @@ Pages touched: [[INDEX]], [[log]]
 
 ---
 
+## [2026-04-07] query | Sequoia investor pitch deck
+
+Generated Marp slide deck at [[investor-pitch-sequoia]]. 13 content slides + 3 appendix slides. Structure: Company Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Flywheel → Distribution → Competition → Traction (gap) → Team (gap) → The Ask → Appendices (unit economics sensitivity, risks, roadmap).
+Two gaps flagged: Traction metrics and Team bios need to be populated before use.
+Pages touched: [[investor-pitch-sequoia]], [[INDEX]], [[log]]
+
+---
+
 ## [2026-04-07] update | V4 canonicalization + lean canvas
 
 Resolved all outstanding contradictions by marking V4 (investment memo) as the single canonical economic model. Updated pages: [[local-credits]], [[referral-system]], [[ambassador-program]], [[unit-economics]], [[flywheel]], [[local-app]]. Added superseded banners to [[local-economy-vision]] and [[branding-framework-it]]. Corrected ambassador program: no sign-up bonus, 1% of volume only.
