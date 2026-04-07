@@ -14,6 +14,14 @@ Pages touched: [[INDEX]], [[log]]
 
 ---
 
+## [2026-04-07] update | V4 canonicalization + lean canvas
+
+Resolved all outstanding contradictions by marking V4 (investment memo) as the single canonical economic model. Updated pages: [[local-credits]], [[referral-system]], [[ambassador-program]], [[unit-economics]], [[flywheel]], [[local-app]]. Added superseded banners to [[local-economy-vision]] and [[branding-framework-it]]. Corrected ambassador program: no sign-up bonus, 1% of volume only.
+Created output: [[lean-canvas]] — full 9-section lean canvas synthesised from all sources.
+Pages touched: [[local-credits]], [[referral-system]], [[ambassador-program]], [[unit-economics]], [[flywheel]], [[local-app]], [[local-economy-vision]], [[branding-framework-it]], [[lean-canvas]], [[INDEX]]
+
+---
+
 ## [2026-04-07] ingest | Batch — all 10 raw sources
 
 Ingested all 10 raw source files. Created 23 wiki pages total (10 source pages, 9 concept pages, 4 entity pages).

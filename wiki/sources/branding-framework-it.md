@@ -7,6 +7,8 @@ related: [brand-identity, competitors, user-personas]
 updated: 2026-04-07
 ---
 
+> ⚠️ **PARTIALLY SUPERSEDED.** Economic figures in this doc (15% commission, 2% L1 / 0.5% L2 referral rates) are outdated. Canonical model is V4: 5% commission, 0.6%/0.3% rates, no ambassador sign-up bonus. Brand identity, personality, voice guidelines, and positioning content remain fully valid.
+
 Italian-language branding framework (March 2026) based on the Gibson Biddle Netflix model. Defines Local's positioning model, brand pyramid, personality, competitive positioning, and voice guidelines. The definitive brand reference document.
 
 ## Il Modello di Posizionamento

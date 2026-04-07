@@ -5,7 +5,7 @@
 
 ## 1. Executive Summary
 
-Local is the Operating System for Small-Town Commerce. We capture the €1.5B+ long tail of digital commerce in Tier-3 and Tier-4 municipalities (5k–30k residents) where incumbent aggregators cannot survive. By completely eliminating rider logistics—restaurateurs handle their own delivery—we obliterate the predatory 30% aggregator tax, replacing it with a flat 5% take rate. Our distribution is entirely decentralized through the $LOCAL tokenized loyalty ecosystem: users earn lifetime revenue share for onboarding merchants (1% B2B) and referring friends (0.6% B2C). Profitable from day one, Local runs at 75% gross margins and breaks even at just 50 orders per month per venue. Built for the community, fueled by an economic flywheel, Local restores data sovereignty to merchants and capital retention to local economies.
+Local is the Operating System for Small-Town Commerce. We capture the €1.5B+ long tail of digital commerce in Tier-3 and Tier-4 municipalities (5k–30k residents) where incumbent aggregators cannot survive. By completely killing OPEX costs and eliminating rider logistics—restaurateurs handle their own delivery—we obliterate the predatory 30% aggregator tax, replacing it with a flat 5% take rate. Our distribution is entirely decentralized through the $LOCAL tokenized loyalty ecosystem: users earn lifetime revenue share for onboarding merchants (1% B2B) and referring friends (0.6% B2C). Profitable from day one, Local runs at 75% gross margins and breaks even at just 50 orders per month per venue. Built for the community, fueled by an economic flywheel, Local restores data sovereignty to merchants and capital retention to local economies.
 
 ---
 
@@ -25,7 +25,7 @@ Local is the Operating System for Small-Town Commerce. We capture the €1.5B+ l
 
 ## 3. Market Opportunity (TAM/SAM/SOM)
 
-*Macro-Awareness:* In a high-interest-rate environment, capital-heavy gig-economy models are punished by the market. Local is an asset-light, capital-efficient counter-cyclical play. The platform thrives on ESG principles by democratizing earnings through revenue-share and preserving local economic sovereignty. 
+*Macro-Awareness:* In a high-interest-rate environment, capital-heavy gig-economy models are punished by the market. Local is an asset-light, capital-efficient counter-cyclical play. The platform thrives on ESG principles by democratizing earnings through revenue-share and preserving local economic sovereignty.
 
 We utilize a bottom-up logic based on Italy's ~7,900 municipalities (populations 5k–100k), averaging 5 active merchants scaling to fully saturated ecosystems, 150 orders/month, at a €25–€28 AOV constraint to formulate sizing.
 
@@ -86,7 +86,7 @@ Modern digital maturity focusing intensely on an architecture optimized for inde
 | **Gross Margin** | **≈ 75%** | Lean cloud operations; excludes fixed infra/AI API costs which amortize extremely rapidly at scale. |
 
 **CAC vs LTV Implications:**
-- **CAC:** Variable and mathematically capped at exactly the 1.5% community pool outflow + €50 one-time ambassador sign-up bonus. Zero generalized marketing burn.
+- **CAC:** Variable and mathematically capped at exactly the 1.5% community pool outflow. Zero generalized marketing burn.
 - **LTV:** Driven by 40-60% industry loyalty redemption rates and highly retentive in-app $LOCAL credits. Break-even per acquired merchant achieved at precisely 50 total orders.
 
 ---
@@ -95,8 +95,8 @@ Modern digital maturity focusing intensely on an architecture optimized for inde
 
 *Proof over Promises:*
 - **Product Velocity:** Multi-platform Dual-Sided React Native MVP with Supabase architecture robustly mapped in 6 weeks. Core transactional loops fully built.
-- **Verification of Model:** The Break-Even hurdle is structurally verified to require identical baseline momentum: ~50 cumulative orders per month per onboarded venue guarantees localized profitability. 
-- **Underlying Capabilities:** Successful deployment of fully idempotent Postgres RPCs ensuring exact, tamper-proof revenue accruals and immutable ledger entries across the zero-CAC networking loops. 
+- **Verification of Model:** The Break-Even hurdle is structurally verified to require identical baseline momentum: ~50 cumulative orders per month per onboarded venue guarantees localized profitability.
+- **Underlying Capabilities:** Successful deployment of fully idempotent Postgres RPCs ensuring exact, tamper-proof revenue accruals and immutable ledger entries across the zero-CAC networking loops.
 
 ---
 
@@ -110,7 +110,7 @@ The team embodies **founder-market fit**, operating with the authenticity of a l
 
 *Year 1 Logic (Conservative Bottom-Up Baseline)*
 
-Target AOV = €28. Expected underlying contribution margin isolates at 8.25% accounting for conservative 50% redemption profiles for $LOCAL payouts. 
+Target AOV = €28. Expected underlying contribution margin isolates at 8.25% accounting for conservative 50% redemption profiles for $LOCAL payouts.
 
 | Quarters | Activated Venues | Total Orders / Mo | Gross Monthly Rev | Monthly Profit Base |
 |---|---|---|---|---|
@@ -137,5 +137,5 @@ Raising a **Pre-Seed / Seed round** to capitalize aggressively on the Tier-3/4 d
 
 ---
 
-> **The North Star Defense**  
+> **The North Star Defense**
 > *Glovo and Deliveroo proved demand exists everywhere, but their heavy logistics limit them to high-density hubs. By removing the logistics vector entirely, Local achieves SaaS-like scalability on localized delivery infrastructure. We operate profitably where others go bankrupt.*

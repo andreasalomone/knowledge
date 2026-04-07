@@ -37,17 +37,15 @@ The $LOCAL Flywheel is Local's self-reinforcing growth engine. Lower merchant fe
 
 Once a town's social network is mapped to $LOCAL referral chains, a competitor must not only replicate the app — they must **buy out the community's accumulated equity**. Every long-term user has built a portfolio of referral relationships, each paying them 0.6% on friends' orders forever. This can't be replicated by price competition.
 
-## Alternative Description (LOCAL-ECONOMY-VISION)
+## Plain-Language Version
 
 ```
 User joins → earns $LOCAL (referrals) →
   spends $LOCAL as discount → saves money → orders more →
-    refers friends (earns 2%* of their orders forever) →
-      friends refer friends (0.5%* second-level) →
+    refers friends (earns 0.6% of their orders forever) →
+      friends refer friends (0.3% second-level) →
         word-of-mouth flywheel → Local becomes the default
 ```
-
-*Note: these rates are from the v3.0 doc. Canonical rates are 0.6% L1 / 0.3% L2 (see [[local-credits]]).
 
 ## Why the Loop is Self-Sustaining
 

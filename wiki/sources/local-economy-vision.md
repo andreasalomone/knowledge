@@ -7,6 +7,8 @@ related: [local-credits, ambassador-program, referral-system, phased-roadmap, un
 updated: 2026-04-07
 ---
 
+> ⚠️ **SUPERSEDED DOCUMENT.** This source uses an older economic model: 15% commission, €28 AOV, 2% L1 / 0.5% L2 referral rates, and a €50 $LOCAL ambassador sign-up bonus. All of these are outdated. The canonical model is V4 (see [[investment-memo]]): 5% commission, €25 AOV, 0.6%/0.3% referral rates, no sign-up bonus. Strategic vision and roadmap content remains valid.
+
 Version 3.0 vision document (March 2026) proposing Local's pivot from food-delivery-only to the "Operating System for Local Commerce" — a hyper-local marketplace where any merchant can onboard as easily as creating an Instagram profile, powered by $LOCAL in-app credits.
 
 ## Core Pivot

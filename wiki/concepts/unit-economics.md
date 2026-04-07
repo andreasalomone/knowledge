@@ -9,9 +9,9 @@ updated: 2026-04-07
 
 Local's unit economics are defined by its zero-rider structure: no logistics cost means ~75% gross margins at scale, with break-even achievable at just 50 orders/month per venue. The canonical financial model is the V4 model from the investment memo (AOV €25, 5% commission).
 
-> ⚠️ Contradiction: LOCAL-ECONOMY-VISION.md (v3.0) models **€28 AOV and 15% commission** — significantly different figures producing very different margins. All other sources (economic flywheel, business canvas, investment memo, LOCALAPP) use **€25 AOV and 5% commission**. The V4 model (investment memo) is canonical. The 15%/€28 model appears superseded.
+**Canonical model: V4 (investment memo).** AOV €25, 5% commission, €0.67 service fee. LOCAL-ECONOMY-VISION.md (v3.0) used €28 AOV / 15% commission — that model is superseded and should not be used for planning.
 
-## Per-Order Economics (Canonical V4, AOV €25)
+## Per-Order Economics (V4, AOV €25)
 
 | Line Item | Amount | % of GMV |
 |---|---|---|

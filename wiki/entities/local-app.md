@@ -59,7 +59,7 @@ Local gives small-town Italian restaurants a digital ordering presence without p
 
 → See [[unit-economics]] for full per-order waterfall.
 
-> ⚠️ Contradiction: LOCAL-ECONOMY-VISION.md (v3.0) documents a **15% commission / €28 AOV** model. All newer sources confirm **5% / €25**. The 5% model is canonical per the investment memo (the most authoritative source).
+LOCAL-ECONOMY-VISION.md (v3.0) used a 15% / €28 model — that is superseded. V4 (investment memo) is canonical.
 
 ## The Growth Engine
 
@@ -69,7 +69,7 @@ Consumer referral: 0.6% of every referred friend's orders, forever. 0.3% second-
 Ambassador (B2B): 1% of onboarded merchant's Local revenue, forever.
 All credits (costs) capped at 1.5% of GMV — the platform can never lose money on the flywheel.
 
-> ⚠️ Contradiction: LOCAL-ECONOMY-VISION and branding-framework-it document **2% L1 / 0.5% L2** rates. The investment memo, AARRR funnel, and business canvas all confirm **0.6% L1 / 0.3% L2**. The lower rates reflect the current canonical V4 model.
+Canonical rates (V4): 0.6% L1 / 0.3% L2 / 1% ambassador (no sign-up bonus). Older docs used 2%/0.5% — superseded.
 
 ## Competitive Position
 

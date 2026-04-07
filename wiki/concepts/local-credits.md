@@ -25,15 +25,15 @@ Display: "$LOCAL balance: 2,800 (≈ €28.00)"
 
 At checkout: toggle "Usa $LOCAL" → balance converted at 100:1 and deducted from total. Max discount: up to 100% of order total (configurable per tenant).
 
-## Issuance Events (Current V4 Model)
+## Issuance Events (V4 Model — Canonical)
 
 | Event | Amount |
 |---|---|
 | L1 Referral (consumer invites friend) | **0.6%** of friend's every order, forever |
 | L2 Referral (friend invites their friend) | **0.3%** of their orders, forever |
-| B2B Ambassador (user onboards merchant) | **1% of merchant's total Local revenue**, forever + €50 $LOCAL sign-up bonus |
+| B2B Ambassador (user onboards merchant) | **1% of merchant's total Local revenue**, forever. No upfront sign-up bonus. |
 
-> ⚠️ Contradiction: LOCAL-ECONOMY-VISION.md (v3.0, March 2026) and branding-framework.md state different rates: **2% L1 / 0.5% L2**. All newer sources (AARRR funnel, business canvas, investment memo) consistently use **0.6% L1 / 0.3% L2**. The V4 economic model (investment memo) is the canonical reference. The earlier 2%/0.5% rates appear to be superseded.
+LOCAL-ECONOMY-VISION.md (v3.0) and branding-framework-it document older rates (2% L1 / 0.5% L2) and a different commission model (15%). Those documents are superseded. V4 (investment memo) is the canonical model.
 
 ## Financial Model
 

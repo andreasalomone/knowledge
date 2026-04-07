@@ -15,11 +15,11 @@ The referral system turns every Local user into a permanent micro-affiliate — 
 |---|---|---|
 | L1 | You refer Alice | **0.6%** of every order Alice places, forever |
 | L2 | Alice refers Bob | **0.3%** of every order Bob places, forever |
-| B2B Ambassador | You onboard Luigi's Pizza | **1%** of Luigi's Pizza's total Local revenue, forever |
+| B2B Ambassador | You onboard Luigi's Pizza | **1%** of Luigi's Pizza's total Local revenue, forever. No sign-up bonus. |
 
 All rewards paid in $LOCAL. Fixed rate: 100 $LOCAL = €1.
 
-> ⚠️ Contradiction: LOCAL-ECONOMY-VISION.md (v3.0) and branding-framework-it state **2% L1 / 0.5% L2**. The investment memo, AARRR funnel, and business canvas consistently use **0.6% L1 / 0.3% L2**. The 0.6%/0.3% rates are the canonical V4 model.
+Rates confirmed by investment memo (V4, canonical). LOCAL-ECONOMY-VISION and branding-framework-it document older rates (2%/0.5%) — those are superseded.
 
 ## Implementation
 

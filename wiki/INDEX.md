@@ -6,7 +6,7 @@ updated: 2026-04-07
 
 # Wiki Index
 
-_Last updated: 2026-04-07 — 23 pages total_
+_Last updated: 2026-04-07 — 24 pages total_
 
 ## Entities
 
@@ -50,7 +50,7 @@ _Last updated: 2026-04-07 — 23 pages total_
 
 | Page | Summary | Date |
 |------|---------|------|
-| _(none yet)_ | | |
+| [[lean-canvas]] | Full lean canvas: customer segments, problem, solution, UVP, moat, channels, revenue, costs, key metrics | 2026-04-07 |
 
 ---
 
