@@ -19,7 +19,7 @@ Local's unit economics are defined by its zero-rider structure: no logistics cos
 | Platform Commission (5%) | €1.25 | 5% |
 | Consumer Service Fee | +€0.67 | flat |
 | Community Pool (1.5% of GMV) | (€0.375) | outflow |
-| Stripe Processing | ≈(€0.63) | absorbed by fee |
+| Stripe Processing | €0.00 | absorbed by restaurant |
 | **Platform Net Revenue** | **≈€0.875 + pool surplus** | **~3.5%+** |
 
 **Gross margin: ~75%.** Net contribution per order: €0.93 (from economic flywheel doc).

@@ -456,7 +456,7 @@
         </p>
 
         <p>
-            The merchant dashboard is a real-time Kanban board (Supabase Realtime WebSockets) that lets restaurant staff manage the full order lifecycle across seven statuses — from <em>pending</em> through <em>in_delivery</em> — with FSM-enforced state transitions at both the API and database layers. A new order triggers a Telegram push notification via a Postgres trigger and the `pg_net` extension: the merchant's phone lights up within seconds, no polling required.
+            The merchant dashboard is a real-time Kanban board (Supabase Realtime WebSockets) that lets restaurant staff manage the full order lifecycle across seven statuses — from <em>pending</em> through <em>in_delivery</em> — with FSM-enforced state transitions at both the API and database layers. A new order triggers a real-time UI update: the merchant's dashboard lights up within seconds, no polling required.
         </p>
 
         <div class="callout">
@@ -473,7 +473,7 @@
         </div>
 
         <p>
-            The V4 economic model is straightforward and deliberately simple. <strong>Every order generates a 5% platform commission on the menu price, plus a €0.67 fixed service fee charged to the consumer.</strong> The service fee covers Stripe processing costs entirely, making the payment rail free for the platform. The 5% commission is then split: 70% (3.5% of GMV) is net platform revenue, and 30% (1.5% of GMV) is allocated to the community referral pool that funds the ambassador and referral rewards system.
+            The V4 economic model is straightforward and deliberately simple. <strong>Every order generates a 5% platform commission on the menu price, plus a €0.67 fixed service fee charged to the consumer.</strong> The Stripe processing fee is absorbed entirely by the restaurant. The €0.67 service fee we charge the user is pure profit for the platform. The 5% commission is then split: 70% (3.5% of GMV) is net platform revenue, and 30% (1.5% of GMV) is allocated to the community referral pool that funds the ambassador and referral rewards system.
         </p>
 
         <p>
@@ -509,13 +509,13 @@
             </div>
             <div class="data-row">
                 <div>Stripe Processing ≈</div>
-                <div>— €0.63</div>
-                <div class="dim">absorbed by fee</div>
+                <div>€0.00</div>
+                <div class="dim">absorbed by restaurant</div>
             </div>
             <div class="data-row">
                 <div><strong>Platform Net Revenue</strong></div>
-                <div class="green"><strong>≈€0.875 + surplus</strong></div>
-                <div class="green"><strong>3.5%+</strong></div>
+                <div class="green"><strong>≈€1.545 + surplus</strong></div>
+                <div class="green"><strong>6.18%+</strong></div>
             </div>
         </div>
 
@@ -635,7 +635,7 @@
                 <span class="risk-badge high">High Intent Risk</span>
             </div>
             <div class="risk-body">
-                Merchants who use Local to acquire customers may attempt to migrate high-value regulars to WhatsApp orders to avoid the 5% fee. <strong>Mitigation:</strong> The platform's value proposition must be operationally indispensable — the real-time Kanban board, the Telegram alerts, the booking system, merchant analytics, and the $LOCAL loyalty wallet make Local significantly cheaper than the alternatives (staff time for phone orders, lost orders during peak hours, zero customer data). The 5% fee is positioned against the 30% bleed, not against free. Additionally, consumers who have accumulated $LOCAL balance have a direct financial incentive to order through the app, not around it.
+                Merchants who use Local to acquire customers may attempt to migrate high-value regulars to WhatsApp orders to avoid the 5% fee. <strong>Mitigation:</strong> The platform's value proposition must be operationally indispensable — the real-time Kanban board, the booking system, merchant analytics, and the $LOCAL loyalty wallet make Local significantly cheaper than the alternatives (staff time for phone orders, lost orders during peak hours, zero customer data). The 5% fee is positioned against the 30% bleed, not against free. Additionally, consumers who have accumulated $LOCAL balance have a direct financial incentive to order through the app, not around it.
             </div>
         </div>
 

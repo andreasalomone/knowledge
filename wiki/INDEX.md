@@ -6,7 +6,7 @@ updated: 2026-04-07
 
 # Wiki Index
 
-_Last updated: 2026-04-07 — 25 pages total_
+_Last updated: 2026-04-07 — 27 pages total_
 
 ## Entities
 
@@ -45,6 +45,7 @@ _Last updated: 2026-04-07 — 25 pages total_
 | [[competitive-landscape]] | Competitive positioning matrix, efficiency gap vs. conversion gap, 4 key differentiators | competitive_landscape.html |
 | [[economic-flywheel]] | Unit economics (€25 AOV, 5% commission), EBITDA progression, 4-step flywheel | economic_flywheel.html |
 | [[investment-memo]] | Seed investment memo: thesis, product, business model V4, distribution, market, risks, the ask | investment_memo.html |
+| [[pg-how-to-convince-investors]] | PG/YC essay — formidable founders, market bets, truth as strategy, rejection handling | pg-how-to-convince-investors.md |
 
 ## Outputs
 
@@ -52,6 +53,12 @@ _Last updated: 2026-04-07 — 25 pages total_
 |------|---------|------|
 | [[lean-canvas]] | Full lean canvas: customer segments, problem, solution, UVP, moat, channels, revenue, costs, key metrics | 2026-04-07 |
 | [[investor-pitch-sequoia]] | Marp investor pitch deck (Sequoia structure): 13 slides + 3 appendix slides, V4 canonical data | 2026-04-07 |
+
+## Concepts (continued)
+
+| Page | Summary | Updated |
+|------|---------|---------|
+| [[investor-pitching-framework]] | PG/YC framework: formidable founders + market + traction; truth as strategy; applied to Local's gaps | 2026-04-07 |
 
 ---
 

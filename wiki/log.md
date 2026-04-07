@@ -14,6 +14,15 @@ Pages touched: [[INDEX]], [[log]]
 
 ---
 
+## [2026-04-07] ingest | pg-how-to-convince-investors.md (scraped via agent browser)
+
+Scraped "How to Convince Investors" by Paul Graham from ycombinator.com/library using the Vercel agent browser (gstack/browse). Saved to raw/pg-how-to-convince-investors.md.
+Created source page [[pg-how-to-convince-investors]] and concept page [[investor-pitching-framework]].
+Concept page includes application of PG's three criteria (formidable founders, market, traction) to Local, with explicit gap flags: team slide and traction slide are both empty and are the most important things to fill before pitching.
+Pages touched: [[pg-how-to-convince-investors]], [[investor-pitching-framework]], [[INDEX]], [[log]]
+
+---
+
 ## [2026-04-07] query | Sequoia investor pitch deck
 
 Generated Marp slide deck at [[investor-pitch-sequoia]]. 13 content slides + 3 appendix slides. Structure: Company Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Flywheel → Distribution → Competition → Traction (gap) → Team (gap) → The Ask → Appendices (unit economics sensitivity, risks, roadmap).

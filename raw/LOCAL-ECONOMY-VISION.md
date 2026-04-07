@@ -98,18 +98,18 @@ This is Phase 3+. Not MVP.
 |---|---|---|
 | **GMV** | €28.00 | 100% |
 | **Platform commission (15%)** | €4.20 | 15.00% |
-| **Payment processing** | (€0.91) | 3.25% |
+| **Payment processing** | €0.00 | 0.00% |
 | **$LOCAL redemption (50% rate)** | (€0.70) | 2.50% |
 | **Cloud infra** | (€0.28) | 1.00% |
-| **Contribution margin** | **€2.31** | **8.25%** |
+| **Contribution margin** | **€3.22** | **11.50%** |
 
 ### 3.2 Sensitivity Analysis
 
 | Scenario | $LOCAL Redemption Rate | Contribution Margin | % of GMV |
 |---|---|---|---|
-| **Best case** (low redemption) | 30% | €2.78 | 9.93% |
-| **Base case** | 50% | €2.31 | 8.25% |
-| **Worst case** (everyone redeems) | 100% | €1.61 | 5.75% |
+| **Best case** (low redemption) | 30% | €3.69 | 13.18% |
+| **Base case** | 50% | €3.22 | 11.50% |
+| **Worst case** (everyone redeems) | 100% | €2.52 | 9.00% |
 
 **Even at 100% redemption, every order is profitable.**
 
@@ -124,8 +124,8 @@ This is Phase 3+. Not MVP.
 
 | Scenario | Orders/month needed for break-even |
 |---|---|
-| Base case (€2.31 CM) | **1,299 orders** (~43/day) |
-| Worst case (€1.61 CM) | **1,863 orders** (~62/day) |
+| Base case (€3.22 CM) | **932 orders** (~31/day) |
+| Worst case (€2.52 CM) | **1,190 orders** (~39/day) |
 
 With 10 active restaurants averaging 6 orders/day each = 1,800 orders/month → **break-even at 10 restaurants**.
 

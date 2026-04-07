@@ -54,7 +54,7 @@ Industry loyalty redemption rate: 40–60% — not all $LOCAL earned gets redeem
 
 ## Regulatory Status
 
-Architected as a closed-loop, non-convertible, Euro-pegged loyalty instrument. Legally analogous to airline miles or supermarket points — decades of regulatory precedent. Cannot be exchanged for fiat, transferred P2P, or used outside Local ecosystem. 100% backed by Stripe fiat flows, no on-chain component in Phase 1.
+Architected as a closed-loop, non-convertible, Euro-pegged loyalty instrument. Legally analogous to airline miles or supermarket points — decades of regulatory precedent. Cannot be exchanged for fiat, transferred P2P, or used outside Local ecosystem. 100% backed by Stripe fiat flows (the costs of which are absorbed by restaurants), no on-chain component in Phase 1.
 
 Never call it a "token" in consumer-facing copy. Use "crediti Local" or "punti".
 

@@ -33,4 +33,4 @@ The EU Platform Work Directive (Dec 2026) forces "presumption of employment" for
 
 ## Weakness
 
-No control over delivery quality or timing — entirely managed by the restaurant. Service quality varies town-by-town based on the restaurant's own fleet. Mitigation: merchant rating systems; operational tooling (Kanban, Telegram alerts) that makes merchant staff more efficient than a professional rider.
+No control over delivery quality or timing — entirely managed by the restaurant. Service quality varies town-by-town based on the restaurant's own fleet. Mitigation: merchant rating systems; operational tooling (Kanban, Realtime Dashboard) that makes merchant staff more efficient than a professional rider.

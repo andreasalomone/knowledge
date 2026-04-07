@@ -38,7 +38,7 @@ Local gives small-town Italian restaurants a digital ordering presence without p
 **Key merchant features:**
 - Real-time order Kanban (Supabase Realtime WebSockets), 7 statuses from `pending` to `in_delivery`
 - FSM-enforced state transitions at API and DB layers — no invalid status changes
-- Telegram push notification on new order via `pg_net` Postgres trigger, no polling
+- Real-time dashboard updates on new order via WebSockets, no polling
 - 5-min onboarding: paste Instagram URL → Firecrawl renders page → Gemini extracts structured menu → idempotent upsert → live in minutes
 
 **Key platform features:**
@@ -51,7 +51,7 @@ Local gives small-town Italian restaurants a digital ordering presence without p
 | Metric | Value |
 |---|---|
 | Platform commission | **5%** of order GMV |
-| Consumer service fee | **€0.67** per order (covers Stripe) |
+| Consumer service fee | **€0.67** per order (pure profit) |
 | Net platform margin | **~3.5%** of GMV (after 1.5% community pool) |
 | Gross margin at scale | **~75%** |
 | Break-even per venue | **50 orders/month** |

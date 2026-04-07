@@ -80,7 +80,7 @@ Local targets the structural gap in the Italian local commerce market where high
 
 1. **Logistics:** Assumes 85% of small-town restaurants already employ "delivery boys" for phone orders; Local digitizes this existing behavior rather than creating a new workforce.
 2. **Referral Loop:** Assumes the "Revenue Sharing" model reduces Customer Acquisition Cost (CAC) by at least 40% compared to traditional digital ad spend.
-3. **Monetization:** 5% commission + €0.67 consumer service fee is sufficient to cover cloud infrastructure, referral payouts, and profit due to the lack of "Last-Mile" logistics liability.
+3. **Monetization:** 5% commission + €0.67 consumer service fee (pure profit) is sufficient to cover cloud infrastructure, referral payouts, and profit due to the lack of "Last-Mile" logistics liability. Stripe fees are absorbed by restaurants.
 
 ---
 
@@ -404,7 +404,7 @@ As a logistics-lite software platform, Local’s cost structure is highly scalab
 
 * **Variable Costs:** Payment processing (\~2.9% \+ €0.25) \+ Cloud infrastructure (\~1%).
 * **Estimated Floor Price:** \~4% per transaction.
-* **Margin at 5%:** Local's 5% take-rate is split: **1.5%** is returned to the community (Referral/Ambassador Pool), and **3.5%** is the Net Platform Margin. The €0.67 Customer Service Fee covers Stripe costs, protecting this margin.
+* **Margin at 5%:** Local's 5% take-rate is split: **1.5%** is returned to the community (Referral/Ambassador Pool), and **3.5%** is the Net Platform Margin. The €0.67 Customer Service Fee is pure profit. Stripe fees are absorbed by restaurants.
 
 ---
 
@@ -540,10 +540,10 @@ This model assumes an Average Order Value (AOV) of **€25.00**, typical for fam
 | :---- | :---- | :---- | :---- |
 | **Gross Merchandise Value (GMV)** | **€25.00** | 100% | Average order size in Tier 3/4 towns. |
 | **Gross Take-Rate (5% Comm. + Fee)** | **€1.92** | **7.7%** | €1.25 B2B commission (5%) + €0.67 service fee (customer paid). |
-| **Payment Processing (Stripe)** | (€0.63) | 2.5% | Estimated European gateway fees (~1.5% \+ €0.25). Covered by service fee. |
+| **Payment Processing (Stripe)** | **€0.00** | **0%** | Fees are absorbed entirely by the restaurant. |
 | **Community Pool Allocation** | (€0.38) | 1.5% | 30% of the 5% commission (1.5% GMV) injected into $LOCAL rewards pool. |
 | **Cloud Infrastructure & Support** | (€0.28) | 1.1% | Scalable Supabase/Vercel/AWS costs. |
-| **Contribution Margin (Per Order)** | **€0.63** | **2.5%** | **Target: Positive CM immediately**. |
+| **Contribution Margin (Per Order)** | **€1.26** | **5.04%** | **Target: Positive CM immediately**. |
 
 ---
 
@@ -766,9 +766,9 @@ Questa simulazione finanziaria analizza l'economia di un **singolo ordine tipo d
 | **Valore Lordo Ordine (GMV)** | **25,00 €** | **25,00 €** | Prezzo di listino ristorante. |
 | **Commissione Piattaforma (5%)** | **(1,25 €)** | **(3,75 €)** | Local costa 3 volte meno di Just Eat. |
 | **Community Rewards (1,5%)** | **(0,37 €)** | **0,00 €** | Parte della commissione torna agli utenti (Referral + Ambasciatore). |
-| **Costi Transazione (Stripe/Satispay)** | **(0,63 €)** | **(0,63 €)** | Su Local sono coperti dal Service Fee di 0,67€ pagato dall'utente. |
-| **Ricavo Netto per Local** | **0,88 €** | **3,12 €** | Local trattiene solo il 3,5% dell'ordine. |
-| **Incasso Netto Ristorante** | **23,75 €** | **21,25 €** | **+2,50 € di profitto extra per il locale.** |
+| **Costi Transazione (Stripe/Satispay)** | **0,00 €** | **(0,63 €)** | Su Local sono assorbiti dal ristorante (0,63€). |
+| **Ricavo Netto per Local** | **1,55 €** | **3,12 €** | Local trattiene il 3,5% + 0,67€ di puro profitto. |
+| **Incasso Netto Ristorante** | **23,12 €** | **21,25 €** | **+1,87 € di profitto extra per il locale.** |
 
 ---
 
@@ -776,9 +776,9 @@ Questa simulazione finanziaria analizza l'economia di un **singolo ordine tipo d
 
 A differenza dei competitor che usano le commissioni per coprire l'acquisizione clienti (Google/Meta Ads), Local redistribuisce esattamente metà del suo take-rate nella comunità:
 
-1. **Costi Tecnici e Gateway (~0,91 €):** Copre i costi di elaborazione pagamenti digitali Stripe (0,63€) e l'infrastruttura cloud (0,28€). Coperto quasi interamente dal Service Fee.
+1. **Costi Tecnici e Cloud (~0,28 €):** Copre l'infrastruttura cloud (0,28€). I costi Stripe sono assorbiti dal ristorante.
 2. **Community Rewards (0,37 €):** Pari al 1,5% del valore ordine. Questo budget finanzia i premi Referral (L1 0,6%, L2 0,3%) e la quota Ambasciatore (0,6%).
-3. **Margine Operativo Local (0,88 €):** Profitto netto per ordine (Contribution Margin) pari al 3,5% del GMV.
+3. **Margine Operativo Local (1,55 €):** Profitto netto per ordine (Contribution Margin) costituito dal 3,5% del GMV e il Service Fee di 0,67€.
 
 ### **Il Vantaggio Competitivo per il Ristoratore**
 

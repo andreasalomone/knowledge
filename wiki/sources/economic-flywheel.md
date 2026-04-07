@@ -19,11 +19,11 @@ Financial model document proving the scalability of the "Zero-Rider" model in Ti
 
 | Cost Distribution | Amount |
 |---|---|
-| Stripe Processing | €0.62 |
+| Stripe Processing | €0.00 |
 | $LOCAL Rewards (Max) | €0.37 |
-| **Variable Cost** | **€0.99** |
+| **Variable Cost** | **€0.37** |
 
-**Net Contribution per order: €0.93 — 75% Gross Margin.**
+**Net Contribution per order: €1.55 — 75%+ Gross Margin.**
 
 ## Scalability Projection (1 venue)
 

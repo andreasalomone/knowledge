@@ -98,8 +98,8 @@ All revenue extracted via automated Stripe Connect split-payments at time of tra
 | Stream | Rate | Notes |
 |---|---|---|
 | **Merchant commission** | **5% of GMV** | Primary revenue. Restaurant pays per order, no upfront cost. |
-| **Consumer service fee** | **€0.67 per order** | Fixed fee charged to the consumer. Covers Stripe processing entirely, protecting the commission margin. |
-| **Net platform margin** | **~3.5% of GMV** | After 1.5% community pool allocation. |
+| **Consumer service fee** | **€0.67 per order** | Fixed fee charged to the consumer. This is pure profit for the platform. |
+| **Net platform margin** | **~6.18% of GMV** | After 1.5% community pool allocation (+ flat fee profit). |
 
 **Future streams (Phase 2+):**
 - Promoted listings: €5–50/week per merchant
@@ -112,7 +112,7 @@ All revenue extracted via automated Stripe Connect split-payments at time of tra
 ## 8. Cost Structure
 
 **Variable costs (per order):**
-- Stripe payment processing: ~€0.62 per order at €25 AOV (fully absorbed by €0.67 service fee)
+- Stripe payment processing: fully absorbed by the restaurant
 - $LOCAL community pool: max 1.5% of GMV (~€0.375 per order). Expected real outflow: ~0.315% of GMV. Self-liquidating — capped at commission allocation.
 
 **Fixed costs (monthly, lean phase):**
@@ -137,7 +137,7 @@ All revenue extracted via automated Stripe Connect split-payments at time of tra
 | **Orders/month per venue** | Number of orders processed through Local per active restaurant | Primary unit economics driver; break-even at 50/month |
 | **Active restaurants per town** | Number of live merchants in a given municipality | Determines supply density and consumer value |
 | **GMV** | Gross merchandise value across all orders | Top-line health indicator |
-| **Take rate** | Platform net revenue / GMV | Should track toward 3.5% at steady state |
+| **Take rate** | Platform net revenue / GMV | Should track toward 6.18% at steady state |
 | **$LOCAL redemption rate** | % of earned $LOCAL actually spent as discounts | Industry baseline: 40–60%; higher = better retention signal |
 | **Referral conversion rate** | % of referred users who place ≥1 order | Measures flywheel momentum |
 | **Ambassador-attributed merchant onboards** | Merchants onboarded via ambassador vs. direct | Validates zero-CAC distribution thesis |

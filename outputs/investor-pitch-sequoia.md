@@ -184,7 +184,7 @@ The vision is not a food app. Food is the wedge. Once the $LOCAL wallet is train
 Conversational UI ("In quanti siete?" before restaurant grid). Deferred auth — browse and build cart, sign up only at checkout. $LOCAL wallet. Real-time order status.
 
 **Merchant**
-Real-time Kanban order management (Supabase Realtime). 7 statuses, FSM-enforced at API + DB layer. Telegram push on new order via `pg_net` — no polling. Merchant owns their customer data.
+Real-time Kanban order management (Supabase Realtime). 7 statuses, FSM-enforced at API + DB layer. Realtime dashboards on new order — no polling. Merchant owns their customer data.
 
 **Platform**
 Anti-tamper checkout RPC (`create_order_v2`): server-side price recalculation vs. client total within ±€0.05, atomic wallet deduction, ledger entries — single transaction. No race conditions.
@@ -201,10 +201,10 @@ Anti-tamper checkout RPC (`create_order_v2`): server-side price recalculation vs
 |---|---|---|
 | Restaurant nets | €23.75 | 95% |
 | Platform commission (5%) | €1.25 | 5% |
-| Consumer service fee | +€0.67 | flat |
+| Consumer service fee | +€0.67 | pure profit |
 | Community pool (max payout) | (€0.375) | 1.5% |
-| Stripe processing | ≈(€0.63) | absorbed by fee |
-| **Platform net revenue** | **≈€0.875 + surplus** | **~3.5%+** |
+| Stripe processing | €0 | absorbed by restaurant |
+| **Platform net revenue** | **≈€1.545 + surplus** | **~6.18%+** |
 
 **Gross margin: ~75%. Break-even: 50 orders/month per venue.**
 
@@ -338,7 +338,7 @@ Industry loyalty redemption baseline: 40–60%.
 
 | Risk | Severity | Mitigation |
 |---|---|---|
-| Merchant churn to WhatsApp | High | Kanban + Telegram alerts + analytics make Local operationally indispensable. Consumer $LOCAL balance incentivises ordering through the app, not around it. |
+| Merchant churn to WhatsApp | High | Kanban + analytics make Local operationally indispensable. Consumer $LOCAL balance incentivises ordering through the app, not around it. |
 | Ambassador/referral fraud | High | Credits accrue only on `delivered` status. SMS OTP required. Idempotent RPCs. Phase 2: anomaly detection + minimum order thresholds. |
 | $LOCAL regulatory classification | Medium | Closed-loop, non-convertible, fixed-rate (100:1). Legally analogous to airline miles. 100% backed by Stripe fiat. No on-chain component in Phase 1. |
 | Incumbent retaliation | Medium | Cannot profitably enter low-density markets with riders. Lowering to 5% requires eliminating rider fleets. More likely: they accelerate retreat from Tier-3/4. |

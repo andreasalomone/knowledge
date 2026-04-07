@@ -55,7 +55,7 @@ Gross Margin: ~75%.
 
 ## 7. Cost Structure
 
-**Variable:** $LOCAL Rewards Pool (max 1.5% of order value), Stripe fees (absorbed by service fee).
+**Variable:** $LOCAL Rewards Pool (max 1.5% of order value). Stripe fees are absorbed entirely by the restaurant.
 
 **Fixed:** Supabase & DB infra, AI Extractions (Firecrawl/Gemini), EAS Build CI/CD.
 

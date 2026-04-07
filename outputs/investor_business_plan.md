@@ -43,7 +43,7 @@ Modern digital maturity focusing intensely on an architecture optimized for inde
 
 - **Infrastructure:** Multi-role, multi-tenant cross-platform mobile application (React Native/Expo) backed by an atomic Supabase/PostgreSQL data layer.
 - **High-Fidelity Operations:** Checkout execution relies on a secure Postgres RPC (`create_order_v2`) driving atomic deductions, real-time calculations (comparing client-submitted totals to live database prices within a ±€0.05 tolerance), and zero race condition ledger entries.
-- **Merchant OS:** Real-time WebSockets (Supabase) power a dynamic Kanban board for merchants, with immediate Telegram push notifications via Postgres triggers (`pg_net`) bridging the mobile tech gap.
+- **Merchant OS:** Real-time WebSockets (Supabase) power a dynamic Kanban board for merchants, with immediate real-time dashboard updates bridging the mobile tech gap.
 - **AI Automation:** Zero-friction merchant onboarding. Firecrawl extracts JavaScript HTML, and Gemini models natively structure products, prices, and variants straight into `upsert` queries.
 
 ---
@@ -80,9 +80,9 @@ Modern digital maturity focusing intensely on an architecture optimized for inde
 | Metric | Amount / % on €25 AOV | Logic & Margin Profile |
 |---|---|---|
 | **Merchant Commission** | €1.25 (5%) | Flat rate applied to the menu price. Radical transparency. |
-| **Service Fee (Consumer)** | €0.67 (Fixed) | Pre-offsets 100% of underlying Stripe processing (≈€0.63) and transaction base costs securely over to the consumer. |
+| **Service Fee (Consumer)** | €0.67 (Fixed) | Pure profit for the platform. Stripe processing costs are absorbed directly by the restaurant. |
 | **Pool Outflow Max** | €0.375 (1.5%) | Community pool for L1, L2, and Ambassador rewards. Effectively a strictly capped variable CAC. |
-| **Net Platform Revenue** | **€0.875+ (3.5%+)** | Structural profit floor secured on every transaction regardless of ecosystem redemptions. |
+| **Net Platform Revenue** | **€1.545+ (6.18%+)** | Structural profit floor secured on every transaction (3.5% + €0.67) regardless of ecosystem redemptions. |
 | **Gross Margin** | **≈ 75%** | Lean cloud operations; excludes fixed infra/AI API costs which amortize extremely rapidly at scale. |
 
 **CAC vs LTV Implications:**
