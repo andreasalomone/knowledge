@@ -96,6 +96,23 @@ style: |
 
 ---
 
+<!-- _paginate: false -->
+
+## 00 — Executive Summary
+
+# Three reasons this is the right bet, right now.
+
+**1 · The market is structurally protected.**
+7,900 Italian municipalities, 30M residents, no viable competitor. The EU Platform Work Directive (Dec 2026) makes rider-based models economically unviable in Italy. Local's zero-rider model is structurally exempt.
+
+**2 · The unit economics work from order one.**
+5% commission. 75% gross margin. Break-even at 50 orders/month per venue. Fixed cost base ~€3,000/month. No logistics. No fleet. Pure software.
+
+**3 · The model is confirmed in the hardest conditions.**
+One restaurant. Tier-3 town. 10,000 people. Zero paid CAC. 9× order growth in 3 months. 44.9% loyalty rate vs. 20–30% industry average. Users switched from JustEat.
+
+---
+
 ## 01 — Company Purpose
 
 # Glovo and Deliveroo built billion-dollar businesses in dense cities.
@@ -109,7 +126,7 @@ at **5% commission**, with **zero riders**, profitable from **order one**.
 
 ## 02 — The Problem
 
-# Three failures that coexist in every small Italian town.
+# Three structural failures — all built into the incumbent model, none of them fixable from inside it.
 
 | | |
 |---|---|
@@ -178,7 +195,7 @@ The vision is not a food app. Food is the wedge. Once the $LOCAL wallet is train
 
 ## 06 — Product
 
-# Multi-role. Real-time. Anti-tamper. Built right.
+# The product is live, handling real money, across all three roles.
 
 **Consumer**
 Conversational UI ("In quanti siete?" before restaurant grid). Deferred auth — browse and build cart, sign up only at checkout. $LOCAL wallet. Real-time order status.
@@ -274,13 +291,22 @@ Any user can onboard a local merchant and earn **1% of that merchant's Local rev
 
 ## 11 — Traction
 
-> ❓ *This slide to be populated with live metrics: active venues, orders/month, GMV, active municipalities, ambassador count, referral chain depth.*
+# One restaurant. One town. Zero euros in marketing.
 
-**Target signals for seed close:**
-- 3+ active municipalities
-- 50+ orders/month per active venue
-- ≥3 active ambassadors per municipality
-- Referral chain depth ≥ 2 levels
+> "In Recco — 10,000 people, Liguria — a poke joint switched from JustEat to Local three months ago. Daily revenue went from **€27 to €150**. Orders from **0.5/day to 4.5/day**. 69 unique users, 45% already loyal. We didn't run ads. The restaurant brought their customers, and the app kept them."
+
+| Metric | Result |
+|---|---|
+| Pilot duration | **3 months** · Recco (GE), Tier-3 (10k residents) |
+| Daily orders | 0.5 → *4.5* · **9× growth** · still climbing |
+| Daily restaurant revenue | €27 → *€150* · **5.6×** |
+| Unique users | *69* — zero paid CAC |
+| Loyal users (≥2 orders) | *31 of 69* · **44.9%** vs. 20–30% industry avg |
+| Average LTV | *€43* on €22 AOV |
+| 3-month Local revenue | *€540* |
+| Monthly GMV run rate (now) | *~€2,970/month* and not flattening |
+
+*Users actively switched from JustEat. The €LOCAL flywheel is the retention driver.*
 
 ---
 
@@ -292,7 +318,7 @@ Any user can onboard a local merchant and earn **1% of that merchant's Local rev
 
 ## 13 — The Ask
 
-# Pre-seed / Seed round.
+# Raising to expand from one pilot town to five and prove the flywheel compounds.
 
 **Target milestone before Series A:**
 5 municipalities × 10 venues × 200 orders/month = **~€250k GMV/month.**

@@ -5,6 +5,94 @@ Parse recent entries with: `grep "^## \[" wiki/log.md | tail -10`
 
 ---
 
+## [2026-04-07] ingest | Andrea Salomone – Resume 2024
+
+Ingested founder's 2024 resume. Created [[andrea-salomone]] entity page (founder profile, investor narrative hooks, career track record, open team questions) and [[andrea-salomone-resume]] source summary. Key connections surfaced: Web3/DeFi background grounds the $LOCAL Phase 3 on-chain roadmap; Reasoned Art organic growth engine is the direct design precedent for the ambassador and referral systems; 3.5M€ raise and institutional partnerships (Bulgari, Adidas, Italian Ministry of Culture) are the primary investor credibility hooks for the Sequoia pitch Team slide. No contradictions with existing wiki content. Two open questions flagged: co-founders/early hires status and Andrea's cap table position.
+Pages touched: [[andrea-salomone]], [[andrea-salomone-resume]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] update | Investor deck — McKinsey principles applied
+
+Applied McKinsey Ghost Deck and Rule of Three to [[investor-pitch-sequoia]]. Four changes:
+1. Added Exec Summary slide (slide 00) — Rule of Three pillars: protected market + day-one economics + field-confirmed traction
+2. Slide 02 title sharpened from descriptive ("Three failures that coexist...") to thesis ("Three structural failures — all built into the incumbent model, none fixable from inside it")
+3. Slide 06 title fixed from feature list ("Multi-role. Real-time. Anti-tamper. Built right.") to insight ("The product is live, handling real money, across all three roles.")
+4. Slide 13 title elevated from label ("Pre-seed / Seed round.") to action title ("Raising to expand from one pilot town to five and prove the flywheel compounds.")
+Ghost Deck horizontal logic now holds across all 14 content slides. Team slide (12) remains the only outstanding gap.
+Pages touched: [[investor-pitch-sequoia]], [[log]]
+
+---
+
+## [2026-04-07] ingest | mckinsey-principles.md
+
+Ingested 5 modern McKinsey deck structural rules. Created source page [[mckinsey-principles]] and concept page [[mckinsey-deck-principles]] applying the framework to Local.
+Ghost Deck test run against [[investor-pitch-sequoia]] title sequence: horizontal logic holds across 13 slides; one weak title flagged (slide 06 — "Multi-role. Real-time. Anti-tamper. Built right." reads as features, not insight). Rule of Three pillars defined for Local: market gap + unit economics + traction. Situation-Complication frame drafted for slide 1.
+No contradictions with existing wiki. Complements [[investor-pitching-framework]] (PG lens on content) — McKinsey covers structure, PG covers what investors weight.
+Pages touched: [[mckinsey-principles]], [[mckinsey-deck-principles]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] query | Restaurant elevator pitch
+
+Generated 3-version restaurant sales pitch at [[restaurant-elevator-pitch]]: 30-second cold open, 2-minute full pitch, written leave-behind (WhatsApp/DM format). Includes objection handling for 5 common objections and targeting notes (Traditionalist Merchant persona, requires existing customer base). All numbers grounded in V4 economics (5% vs 30% commission, €2,250 → €375/month on 300 orders) and Poke Musse proof point (€27→€150/day in 3 months, zero CAC).
+Pages touched: [[restaurant-elevator-pitch]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] query | Local Brand Pyramid (Biddle Framework)
+
+Applied Gibson Biddle's Positioning Model and Brand Pyramid to Local using V4 economics and Poke Musse pilot data. Output: [[local-brand-pyramid-biddle]].
+One word Local owns: **Paese**. Headline: "L'economia del tuo paese, nelle tue mani." Three emotional benefits formalised: Pride, Protagonism, Sovereignty. Something bigger: "Ricostruire la sovranità economica dei piccoli centri italiani." Includes product decision filter (does this feature put the town's economy in the hands of its people?) and Netflix/Local comparison table.
+Poke Musse 44.9% loyalty rate cited as empirical proof that the emotional benefits are real.
+Pages touched: [[local-brand-pyramid-biddle]], [[brand-identity]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] query | Dream 100 Outreach Scripts
+
+Generated 3 outreach scripts (Cold Email, IG DM, Loom) for the Local B2B Go-To-Market, targeting "Aggregator Rebel" restaurant archetypes. Scripts utilize the 5-minute AI-generated menu demo as a lead magnet and reference the Poke Musse pilot data.
+Pages touched: [[dream-100-outreach-scripts]], [[INDEX]], [[log]]
+
+## [2026-04-07] ingest | gb-branding-for-builders.md (scraped via WebFetch)
+
+Scraped "Branding for Builders" by Gibson Biddle from gibsonbiddle.medium.com (Medium was behind Cloudflare — used WebFetch fallback after headless browser was blocked). Saved to raw/gb-branding-for-builders.md.
+Created source page [[gb-branding-for-builders]]. Two core frameworks documented: the Positioning Model (3 questions: describe / benefit / personality) and the Brand Pyramid (4 levels: attributes → benefits → emotional benefits → something bigger). Netflix 20-year homepage evolution captured as case study.
+Gap flagged: Local's brand pyramid emotional level and "something bigger" have not yet been formally articulated using the Biddle framework — existing brand docs predate V4 and pilot traction data.
+Pages touched: [[gb-branding-for-builders]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] query | Dream 100 Prospecting Strategy
+
+Generated Dream 100 Strategy mapping out the B2B acquisition framework for Local restaurant partners (Tier-3/4 municipalities). Defines exact ICP, sourcing strategies (social media, aggregators, local communities), scoring systems, and hooks based on the Poke Musse case study.
+Pages touched: [[dream-100-strategy]], [[INDEX]], [[log]]
+
+## [2026-04-07] ingest | Poke Musse pilot case study (Recco, GE)
+
+Created entity page [[poke-musse-pilot]] from live pilot data provided by the founder.
+Poke Musse is Local's first pilot restaurant — a poke joint in Recco (GE), a Tier-3 town of ~10,000 inhabitants.
+
+**Key results (3 months):** €2,620 restaurant revenue, €540 Local revenue, 120 orders, €22 AOV, 69 unique users (31 loyal / 44.9%), €43 LTV, €0 CAC. Daily orders grew 0.5 → 4.5 (9×). Daily restaurant revenue grew €27 → €150 (5.6×). Both metrics still growing.
+
+**Traction slide updated:** [[investor-pitch-sequoia]] slide 11 now shows real Poke Musse data in place of the ❓ placeholder. This satisfies the critical PG/YC traction requirement flagged in [[investor-pitching-framework]].
+
+**Gap flagged:** Implied take rate from pilot data (~17.1%) does not match documented V4 model (5% commission + €0.67 fee). Clarification needed on commission structure for Poke Musse specifically.
+
+Pages touched: [[poke-musse-pilot]], [[investor-pitch-sequoia]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] update | Stripe absorption and Telegram removal
+
+Updated all primary and source documentation across the repository to reflect two key operational changes:
+1. **Economic update:** Stripe processing fees are now explicitly absorbed by the restaurant. The €0.67 consumer service fee is now registered as pure platform profit, raising the net platform margin from ~3.5% + surplus to ~6.1%+.
+2. **Technical update:** Removed all references to Telegram notifications and the `pg_net` trigger integration in favor of WebSockets-based real-time dashboard updates (Supabase Realtime).
+
+Pages touched: [[local-app]], [[zero-rider-model]], [[investment-memo]], [[unit-economics]], [[local-credits]], [[economic-flywheel]], [[business-canvas]], as well as corresponding raw and output files.
+
+---
+
 ## [2026-04-07] init | Knowledge base bootstrapped
 
 Wiki initialized following Karpathy's LLM Wiki pattern.
@@ -73,3 +161,9 @@ Ingested all 10 raw source files. Created 23 wiki pages total (10 source pages, 
 - Year 1 financial projection under the canonical 5% model (all projections use the superseded 15% model)
 - Exact ambassador sign-up bonus size (50 $LOCAL = €0.50 or €50 worth of $LOCAL = 5,000 $LOCAL)
 - Current active restaurant count and municipality count
+## [2026-04-07] query | Generated comprehensive interactive HTML financial model simulator.
+
+## [2026-04-07] output | Business Plan completo in italiano — Local v1.0
+
+Business plan professionale completo scritto in italiano, destinato a 4 pubblici (investitori, banca, team interno, bandi/acceleratori). 12 sezioni + 4 appendici. Include P&L pluriennale (Anni 1–5) in 3 scenari (conservativo/base/ottimistico) con modello V4 canonico, piano mensile dettagliato Anno 1 (break-even al Mese 7), OKR Anno 1–2, hiring plan, analisi rischi, cap table post-seed, e scheda sintesi per bandi.
+Pages touched: [[business-plan-it]], [[local-app]], [[unit-economics]], [[target-market]], [[competitors]], [[flywheel]], [[poke-musse-pilot]], [[phased-roadmap]], [[ambassador-program]]

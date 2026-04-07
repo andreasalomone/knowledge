@@ -25,6 +25,8 @@ Core traits: **Familiare · Schierato · Generoso · Concreto · Combattivo**
 
 ## Brand Pyramid (Bottom to Top)
 
+> See [[local-brand-pyramid-biddle]] for the full formal Biddle-framework analysis with V4 economics and Poke Musse traction data, including a product decision filter and Netflix comparison. The summary below is the operational shorthand.
+
 **Attributes:** 5% commission, $LOCAL credits, zero-rider, real-time order tracking, referral system, ambassador program, 5-min AI onboarding.
 
 **Product Benefits:** Passive income from referrals; digitalise with sustainable commission; maintain customer relationships; money stays in the community.

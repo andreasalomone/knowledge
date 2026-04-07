@@ -6,16 +6,18 @@ updated: 2026-04-07
 
 # Wiki Index
 
-_Last updated: 2026-04-07 — 27 pages total_
+_Last updated: 2026-04-07 — 36 pages total_
 
 ## Entities
 
 | Page | Summary | Updated |
 |------|---------|---------|
+| [[andrea-salomone]] | Founder profile: Finance BA, Web3/DeFi practitioner, Reasoned Art CMO (3.5M€ raise, Italy's #1 NFT brand), investor narrative hooks, open team questions | 2026-04-07 |
 | [[local-app]] | Local the app — full overview: product, economics, positioning, tech, roadmap | 2026-04-07 |
 | [[competitors]] | Full competitive landscape: JustEat, Glovo, Deliveroo, Alfonsino, WhatsApp, Porter's Five Forces | 2026-04-07 |
 | [[user-personas]] | Four personas: Digital Bridge (Growth Engine), Overwhelmed Parent (Revenue), Traditionalist Merchant (Supply), Budget Student (Volume) | 2026-04-07 |
 | [[target-market]] | Tier 3/4 Italian municipalities (5k–100k residents), TAM/SAM/SOM, white space opportunity | 2026-04-07 |
+| [[poke-musse-pilot]] | First pilot: Poke Musse, Recco (GE). 3 months, 9× order growth, €27→€150/day, 69 users, 44.9% loyal, €540 Local revenue, zero CAC | 2026-04-07 |
 
 ## Concepts
 
@@ -46,6 +48,9 @@ _Last updated: 2026-04-07 — 27 pages total_
 | [[economic-flywheel]] | Unit economics (€25 AOV, 5% commission), EBITDA progression, 4-step flywheel | economic_flywheel.html |
 | [[investment-memo]] | Seed investment memo: thesis, product, business model V4, distribution, market, risks, the ask | investment_memo.html |
 | [[pg-how-to-convince-investors]] | PG/YC essay — formidable founders, market bets, truth as strategy, rejection handling | pg-how-to-convince-investors.md |
+| [[gb-branding-for-builders]] | Gibson Biddle (Netflix VP Product): Positioning Model + Brand Pyramid frameworks, Netflix 20-year homepage evolution as case study | gb-branding-for-builders.md |
+| [[mckinsey-principles]] | 5 modern McKinsey deck rules: Ghost Deck, reverse-engineered data, exec summary blueprint, Situation-Complication, strategy/status segregation | mckinsey-principles.md |
+| [[andrea-salomone-resume]] | Andrea Salomone's 2024 resume: career history, DeFi expertise, Reasoned Art CMO achievements, education, public speaking | Andrea Salomone – Resume 2024.md |
 
 ## Outputs
 
@@ -53,12 +58,19 @@ _Last updated: 2026-04-07 — 27 pages total_
 |------|---------|------|
 | [[lean-canvas]] | Full lean canvas: customer segments, problem, solution, UVP, moat, channels, revenue, costs, key metrics | 2026-04-07 |
 | [[investor-pitch-sequoia]] | Marp investor pitch deck (Sequoia structure): 13 slides + 3 appendix slides, V4 canonical data | 2026-04-07 |
+| [[dream-100-strategy]] | Dream 100 B2B Prospecting Strategy: criteria, sourcing channels, scoring rubric, and 10 archetypes | 2026-04-07 |
+| [[dream-100-outreach-scripts]] | Dream 100 outreach templates: Cold email, Instagram DM, and Loom scripts for B2B | 2026-04-07 |
+| [[local-brand-pyramid-biddle]] | Full Biddle-framework brand pyramid for Local: positioning, emotional benefits, "something bigger", product decision filter | 2026-04-07 |
+| [[restaurant-elevator-pitch]] | 3-version restaurant pitch (30s / 2min / written), objection handling, targeting notes — grounded in Poke Musse data | 2026-04-07 |
+| [[financial-model]] | Complete interactive HTML financial model simulator: unit economics, OpEx, P&L, KPIs, and cap table based on V4 canonical data | 2026-04-07 |
+| [[business-plan-it]] | Business plan completo in italiano (v1.0): 12 sezioni + 4 appendici, P&L Anno 1–5 (3 scenari), OKR, hiring plan, analisi rischi, cap table, scheda bandi | 2026-04-07 |
 
 ## Concepts (continued)
 
 | Page | Summary | Updated |
 |------|---------|---------|
 | [[investor-pitching-framework]] | PG/YC framework: formidable founders + market + traction; truth as strategy; applied to Local's gaps | 2026-04-07 |
+| [[mckinsey-deck-principles]] | McKinsey structural rules applied to Local: Ghost Deck test of Sequoia titles, Rule of Three pillars, Situation-Complication frame | 2026-04-07 |
 
 ---
 
