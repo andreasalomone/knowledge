@@ -24,11 +24,13 @@ La finalità del progetto è triplice: fornire ai ristoratori locali una piattaf
 Siamo nella fase in cui il prodotto iniziale (food delivery) è pienamente operativo e validato da un progetto pilota a Recco (GE), che in tre mesi ha registrato una crescita esponenziale degli ordini, annullando il Customer Acquisition Cost (CAC).
 
 ### 2. Team imprenditoriale coinvolto nel progetto
-Il team imprenditoriale unisce profonde competenze nel settore digitale, nello sviluppo software e, soprattutto, nella conoscenza dei mercati "Tier 3/4" (i piccoli centri urbani italiani).
-[Nota: personalizzare con le vere esperienze. Esempio:]
-- **[Nome Fondatore 1], CEO / CPO:** Responsabile della strategia di prodotto e dell'infrastruttura tecnologica. Vanta esperienza pregressa nella progettazione di piattaforme web e solide basi tecniche. Le sue competenze garantiscono uno sviluppo Agile e la scalabilità dell'architettura zero-rider e real-time basata su WebSocket e Stripe.
-- **[Nome Fondatore 2], COO / Head of Growth:** Esperto in community building e dinamiche di provincia. Gestisce il programma "Ambassador" e le operazioni a livello locale, relazionandosi direttamente con i merchant. La sua profonda rete di contatti in provincia e la gestione sul campo lo rendono cruciale per l'onboarding e la fidelizzazione iniziale dei ristoranti.
-Attualmente l'organizzazione è lean, ma prevede — grazie ai fondi richiesti — l'inserimento strutturale a breve termine di un Lead Engineer/CTO e di un Community Lead dedicati per accelerare lo sviluppo e la penetrazione commerciale.
+Il team imprenditoriale è attualmente guidato dal fondatore, che porta in dote un profilo manageriale ibrido di altissimo livello, unendo profonde competenze nel settore digitale (Digital Marketing, Web3, Finanza) e una comprovata track-record di project management per multinazionali B2B, oltre a una conoscenza capillare delle dinamiche delle PMI del territorio italiano nei mercati "Tier 3/4".
+
+- **Andrea Salomone, Founder & CEO:** Trilingue con background in Finanza presso la Ave Maria University (USA) ed executive training tramite Harvard University (CS50x). Vanta un'eccezionale esperienza nel coordinamento tecnologico e di business per brand di caratura mondiale. Come **Project Manager per adidas** (2022) ha guidato la componente CryptoArt della campagna europea per i 50 anni di "Originals" (120M di impression social), e come **Project Manager per Bulgari** (2021) ha coordinato il debutto globale del brand nel Web3 integrandone ecosistema tech, business e content. Il suo background include la direzione per tre anni in veste di CMO di Reasoned Art, portandola in dodici mesi a diventare prima startup NFT in Italia (con 3.5M€ di fondi sollevati) ideando da zero architetture di acquisizione a CAC nullo (5.000+ lead B2C, 100+ B2B).
+La sua autorevolezza tecnologica e innovativa nel settore lo ha reso un relatore di spicco (Public Speaker) richiesto da enormi poli finanziari tradizionali: è stato ospite nel roadshow di **Invesco US** a Napoli per istruire investitori "A-rated" sulle logiche Web3, e più recentemente a maggio/giugno 2024 è intervenuto come esperto tecnologico per il roadshow del **Gruppo Crédit Agricole e Amundi** nel Nord Italia.
+In qualità di esperto di "Tokenomics", ha applicato le rigorose logiche di distribuzione di valore del Metaverso sulle economie fisiche reali, strutturando il motore matematico dei $LOCAL "loyalty credits" per resistere alla scalabilità. Il suo profilo traccia una rarissima combinazione di solidità finanziario-istituzionale unita a visione sul campo (avendo personalmente gestito come CEO un'agenzia digital per oltre 30 PMI locali), rendendolo una garanzia sulla capacità esecutiva e manageriale del progetto.
+
+Attualmente l'organizzazione è lean per ottimizzare il burn-rate iniziale, ma l'implementazione del funding plan (oggetto del presente bando) prevede l'acquisizione strutturale a breve termine di un Lead Engineer/CTO e di figure direttive per l'area "Community e Growth". Questa espansione organica permetterà di accelerare il go-to-market tecnologico, liberando il fondatore dal coding operativo per concentrarsi a tempo pieno sull'assetto strategico generale, sul fundraising e sull'onboarding B2B delle municipalità.
 
 ---
 
@@ -157,10 +159,40 @@ Partendo dal Food-Delivery (in quanto ha una frequente necessità a corto respir
 
 ## Sezione: Soluzioni innovative
 
-### 1. Soluzioni innovative caratterizzanti l'idea progettuale proposta (Note)
-[Nota: Valorizzare il flag nella piattaforma e incollare il testo sottostante]
-Il tasso d'innovazione implementato nel software si concentra su vari aspetti fondamentali mai approcciati contemporaneamente:
-1. **Piattaforma Architetturale Atomica distribuita "Zero-Rider"**: Costruito tecnicamente per bypassare le rigidità algoritmiche distributive della mobilità da asporto e rendendo l'erogazione flessibile integrando il ristorante come vettore asincrono, abilitando per la prima volta economie in zone fuori asse con abbattimento massivo di costi dell'85%.
-2. **AI-Driven Onboarding Process**: Incorporazione complessa di Modelli Linguistici Multipli connessi con Web Scrapers avanzati permettono di indicizzare entità da meri feed su Instagram o url di portali, convertendole real-time in format catalogo SQL permettendo a piccoli esercizi percorsi di digitalizzazione con una "friction d'ingresso" a barriera non esistente (tempo medio onboarding quantificabile in manciate di minuti anziche ore tramite operatori ed interinali specifici).
-3. **Distribuzione del valore Micro-Sociale (Fly-wheel)**: Il meccanismo di compensazione della clientela ($LOCAL) si pone come prima operazione Fin-tech applicata per la gestione contabile frazionale di incentivi multilivello ad ogni strato cittadino del transato creando per converso ed automaticamente la più potente struttura di Micro-Adversiting geolocalizzato possibile con un grado zero dei costi ed al contempo la totale adesione degli utenze per retention da network-effect relazionale.
-4. **Resilienza ai prezzi via RPC (Secure Validation)**: Sostituzione delle interazioni da Front-End con funzioni di RPC e RLS avanzatissime a lato Backend e Database per combattere hacking di pagamenti client e garanzie sui ricalcoli dei Decimali di Stripe su tutte gli ingressi dei fondi salvadanaio di loyalty incrociato.
+> ✅ Spuntare tutti e tre i checkbox nella piattaforma, poi copiare i testi sottostanti nei rispettivi campi (max 2.000 caratteri ciascuno).
+
+---
+
+### Campo 1: "Note adozione di soluzioni tecniche, organizzative e/o produttive nuove"
+
+Local introduce innovazioni tecniche radicali nel comparto food delivery, con un impatto diretto sulla riduzione dell'impronta ambientale del settore:
+
+1) Architettura "Zero-Rider" — La piattaforma bypassa interamente la necessità di una flotta logistica proprietaria. Il ristorante stesso diventa il vettore di consegna, integrato nel flusso digitale tramite un Kanban real-time con notifiche WebSocket. Questo abbatte dell'85% i costi operativi tipici del settore e rende per la prima volta economicamente sostenibile il delivery nei comuni sotto i 100.000 abitanti. In chiave ambientale, l'eliminazione della flotta dedicata azzera le emissioni aggiuntive di CO₂ generate dai rider motorizzati: le consegne vengono effettuate dal personale del ristorante su tragitti brevi e già esistenti, senza aggiungere veicoli né chilometri alla viabilità locale.
+
+2) AI-Driven Onboarding — L'onboarding dei ristoranti avviene tramite un sistema proprietario che combina Large Language Models (Gemini) con Web Scrapers avanzati (Firecrawl). Il sistema recupera automaticamente il menu da un link Instagram o sito web, lo converte in catalogo strutturato e lo rende operativo in meno di 5 minuti. Questo elimina la barriera all'ingresso per i piccoli esercenti e riduce il consumo di risorse fisiche (stampa menu cartacei, volantini promozionali) sostituendoli con un catalogo digitale sempre aggiornato.
+
+3) Sicurezza transazionale via RPC — Tutte le operazioni economiche sensibili (calcolo commissioni, gestione wallet crediti, split pagamenti Stripe) sono delegate a funzioni server-side RPC e Row Level Security a livello database, eliminando qualsiasi manipolazione client-side e garantendo integrità contabile su ogni transazione.
+
+---
+
+### Campo 2: "Note sviluppo e vendita di prodotti-servizi innovativi o migliorativi"
+
+Local sviluppa e vende un prodotto-servizio radicalmente migliorativo rispetto all'offerta attuale nel mercato di riferimento (comuni Tier 3/4):
+
+Il prodotto è un marketplace software (app mobile iOS/Android + web-app gestionale per il ristoratore) che sostituisce l'attuale sistema di ordinazione informale (telefono/WhatsApp) con un'esperienza digitale completa: catalogo sfogliabile, carrello, pagamento elettronico integrato via Stripe Connect, tracciamento dello stato dell'ordine in tempo reale e sistema di fidelizzazione automatica.
+
+L'elemento di innovazione più significativo è il wallet $LOCAL: un sistema di crediti in-app che distribuisce automaticamente micro-reward a cascata lungo la catena di referral dell'utente. Ad ogni ordine effettuato da un amico invitato, l'invitante riceve lo 0,6% del valore in crediti spendibili. Questo meccanismo — ispirato alla tokenomics decentralizzata ma implementato in un ambiente closed-loop legalmente conforme — trasforma ogni utente in un nodo di distribuzione perpetuamente incentivato, generando crescita organica a costo di acquisizione zero (CAC = 0€).
+
+Il servizio viene erogato ai ristoranti con una commissione del 5% (vs. il 15-35% dei competitor) e al consumatore con un service fee fisso di €0,67 per ordine, posizionando Local come l'unica soluzione economicamente accessibile per le micro-imprese della ristorazione italiana extra-metropolitana.
+
+---
+
+### Campo 3: "Note adozione di modelli di business orientati all'innovazione sociale e ambientale"
+
+Local adotta un modello di business orientato all'innovazione sociale e alla sostenibilità ambientale, agendo su tre direttrici:
+
+1) Inclusione digitale delle micro-imprese — Il 65% della popolazione italiana vive in comuni sotto i 100.000 abitanti dove i servizi di food delivery sono assenti o inaccessibili economicamente. Local colma questo divario offrendo ai ristoratori locali una piattaforma a commissione agevolata (5%) con onboarding automatizzato, abbattendo la barriera tecnologica e finanziaria che oggi esclude migliaia di piccole attività dalla transizione digitale.
+
+2) Redistribuzione del valore alla comunità — Il sistema $LOCAL redistribuisce una quota dei ricavi direttamente ai cittadini sotto forma di crediti spendibili, attraverso il referral perpetuo e l'Ambassador Program. Gli ambassador (semplici residenti) ricevono l'1% delle commissioni generate dai ristoranti che hanno portato sulla piattaforma, creando micro-reddito passivo accessibile a chiunque, senza requisiti di competenza o investimento.
+
+3) Economia circolare locale e riduzione dell'impatto ambientale — A differenza dei grandi aggregatori che estraggono valore dal territorio (commissioni del 30% che escono dal circuito locale), Local trattiene solo il 5% e reinveste il valore nella comunità tramite i crediti $LOCAL, spendibili esclusivamente presso esercenti locali. Questo crea un circolo virtuoso in cui il denaro resta nel tessuto economico del comune. Sul piano ambientale, il modello zero-rider elimina flotte di veicoli dedicati e promuove consegne di prossimità a basso impatto, mentre la digitalizzazione dei menu sostituisce la stampa ricorrente di materiale cartaceo promozionale, contribuendo concretamente alla riduzione dei rifiuti e delle emissioni nei piccoli centri.

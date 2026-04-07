@@ -29,14 +29,16 @@ Andrea's background is unusually well-matched to Local's design:
 
 **Italian market depth** — He founded his own digital marketing agency serving Italian SMEs (30+ clients), and led Italy's #1 NFT brand. He understands Italian business culture, the digitalisation gap in small-town merchants, and how to reach them — the precise insight behind [[target-market]] (Tier 3/4 towns).
 
-**B2B distribution track record** — He has driven institutional partnerships (Italian Ministry of Arts and Culture, Government of Jordan, Bulgari, Adidas) and a 3.5M€ raise. Credibility when selling to restaurant owners and approaching investors.
+**B2B distribution & Institutional network** — He has an exceptional track record of driving and coordinating top-tier institutional partnerships. As a Project Manager, he led the CryptoArt component for adidas Originals' 50-year European campaign ("made Originals") and orchestrated Bulgari's technical and business debut into Web3. Furthermore, his authority in the tech space has made him a featured public speaker for major traditional financial institutions, presenting to A-rated investors at Invesco US ("Profumo di Metaverso" roadshow) and Gruppo Crédit Agricole & Amundi. This network and credibility are immense assets when approaching investors or scaling high-level B2B sales.
 
 ## Career Track Record
 
 | Role | Company | Period | Headline Result |
 |---|---|---|---|
 | Founder | Local | 2023– | [[poke-musse-pilot]]: 9× order growth, €27→€150/day, zero CAC |
+| Public Speaker | Gruppo Crédit Agricole & Invesco US | 2022, 2024 | Addressed A-rated traditional investors on Web3 scale and tech innovation |
 | Product & DeFi Advisor | Hodlie | Jun. 2023–current | +30% monthly performance vs. benchmark, +120% from prev. high |
+| Project Manager | adidas & Bulgari | 2021–2022 | Led Web3 components for major European ad campaigns ("made Originals") |
 | Chief Marketing Officer | Reasoned Art | Jan. 2021–Jan. 2024 | Italy's #1 NFT brand in 1 year; 3.5M€ raised |
 | CEO | The Italian Digital Agency | 2020–2022 | 30+ SME clients; first client +70% annual revenue |
 | Marketing Manager | Orbit Interactive | 2019–2020 | 200k app downloads in a single day (Trump Lincoln Memorial campaign) |

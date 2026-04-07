@@ -22,6 +22,8 @@ Led strategic, marketing, communications, and product efforts for one of Italy's
 - Built an organic growth engine: 5,000+ individual leads, 100+ B2B leads.
 - Sold out a historic NFT collection with the Italian Ministry of Arts and Culture in under two months (100k Twitter followers, 20k Discord members before mint).
 - Coordinated Bulgari's web3 debut (Magnifica Christmas campaign) and Adidas Originals 2022 European Brand Campaign (IRL activations across Europe, 120M social impressions — highest-graded Adidas EU campaign of the decade per customer surveys).
+- **Project Manager @ adidas (Jul 2022 – Sep 2022):** PM for the CryptoArt component of the adidas Originals 50-year European campaign ("made Originals"), coordinating young artists to remix the brand's history and future.
+- **Project Manager @ Bulgari (Nov 2021 – Dec 2021):** Coordinated the tech, business, and content components for Bulgari's milestone first step into Web3.
 
 ### The Italian Digital Agency — CEO (2020 – 2022)
 Founded own digital marketing agency helping Italian SMEs with digitalisation, PR, and marketing. 30+ clients under management. Helped first client increase annual revenue by 70% via digitalization, automation, and organic word-of-mouth flywheel.
@@ -36,7 +38,7 @@ Curated national and international digital campaigns. Managed Trump's 2019 Linco
 | Reasoned Art — #1 NFT brand in Italy | 1 year from zero |
 | Reasoned Art — capital raised | 3.5M€ |
 | NFT collection with Italian Ministry of Arts & Culture | Sold out in <2 months |
-| Adidas EU campaign | 120M social media impressions |
+| Adidas EU "made Originals" campaign | 120M social media impressions |
 | DeFi farming guide | 10,000+ users |
 | Personal DeFi newsletter | 3,000 subscribers, 50%+ open rate |
 | Hodlie performance uplift | +30% monthly vs. benchmark |
@@ -60,7 +62,9 @@ Honors: Dean's List (2016, 2017, 2018); Sigma Beta Delta Honor Business Society;
 
 ## Public Speaking
 
-Politecnico di Milano, Italian Blockchain Observatory, Credite Agricole Roadshow, Invesco's Roadshow 2022, Web Marketing Festival (WMF2022), Master Z, BRS.
+- **Gruppo Crédit Agricole & Amundi (May 2024 – Jun 2024):** Roadshow guest expert on Web3 and tech innovation across four locations in northern Italy.
+- **Invesco US (Oct 2022):** Speaker at the "Profumo di Metaverso" roadshow in Napoli, presenting Web3 insights to a crowd of A-rated investors.
+- Politecnico di Milano, Italian Blockchain Observatory, Web Marketing Festival (WMF2022), Master Z, BRS.
 
 ## Relevance to Local
 

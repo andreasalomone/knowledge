@@ -5,6 +5,20 @@ Parse recent entries with: `grep "^## \[" wiki/log.md | tail -10`
 
 ---
 
+## [2026-04-07] query | Invitalia Application Draft (Capo II)
+
+Generated `outputs/invitalia.md` containing pre-written, copy-paste ready text for the Invitalia "ON - Oltre Nuove imprese a tasso zero" portal. Mapped the Local business plan to specific portal sections: Value Proposition, Market Analysis, Growth Strategy, and Key Resources. Tailored the "Soluzioni Innovative" section into three blocks of <2,000 characters each to match the portal's UI, including specific arguments for "Zero-Rider" environmental impact (no dedicated fleet = zero added emissions) and social innovation (digital inclusion of small-town SMEs).
+Pages touched: [[invitalia-application-draft]], [[business-plan-it]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-07] update | Founder profile enriched (adidas, Bulgari, Invesco)
+
+Updated [[andrea-salomone]] and [[andrea-salomone-resume]] with detailed credentials from new LinkedIn source screenshots. Key additions: Project Manager roles for **adidas** (Originals 50-year European campaign, 120M impressions) and **Bulgari** (Web3 debut); Public Speaking engagements at **Invesco US** ("Profumo di Metaverso") and **Gruppo Crédit Agricole / Amundi**. These additions significantly strengthen the "Team" narrative for both the investor pitch and the Invitalia application.
+Pages touched: [[andrea-salomone]], [[andrea-salomone-resume]], [[invitalia-application-draft]], [[INDEX]], [[log]]
+
+---
+
 ## [2026-04-07] ingest | Andrea Salomone – Resume 2024
 
 Ingested founder's 2024 resume. Created [[andrea-salomone]] entity page (founder profile, investor narrative hooks, career track record, open team questions) and [[andrea-salomone-resume]] source summary. Key connections surfaced: Web3/DeFi background grounds the $LOCAL Phase 3 on-chain roadmap; Reasoned Art organic growth engine is the direct design precedent for the ambassador and referral systems; 3.5M€ raise and institutional partnerships (Bulgari, Adidas, Italian Ministry of Culture) are the primary investor credibility hooks for the Sequoia pitch Team slide. No contradictions with existing wiki content. Two open questions flagged: co-founders/early hires status and Andrea's cap table position.
