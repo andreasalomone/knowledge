@@ -1,12 +1,12 @@
 ---
 title: Wiki Index
 type: index
-updated: 2026-04-07
+updated: 2026-04-08
 ---
 
 # Wiki Index
 
-_Last updated: 2026-04-07 — 37 pages total_
+_Last updated: 2026-04-08 — 41 pages total_
 
 ## Entities
 
@@ -51,6 +51,8 @@ _Last updated: 2026-04-07 — 37 pages total_
 | [[gb-branding-for-builders]] | Gibson Biddle (Netflix VP Product): Positioning Model + Brand Pyramid frameworks, Netflix 20-year homepage evolution as case study | gb-branding-for-builders.md |
 | [[mckinsey-principles]] | 5 modern McKinsey deck rules: Ghost Deck, reverse-engineered data, exec summary blueprint, Situation-Complication, strategy/status segregation | mckinsey-principles.md |
 | [[andrea-salomone-resume]] | Andrea Salomone's 2024 resume: career history, DeFi expertise, Reasoned Art CMO, PM roles for adidas/Bulgari, public speaking for Invesco/CA. | Andrea Salomone – Resume 2024.md |
+| [[sequoia-pmf-terrifying-questions]] | Sequoia Arc PMF companion framework: 4 terrifying questions (right to exist, problem validation, behavior change, value exchange) with case studies (Nubank, DoorDash, Dropbox, Square) | sequoia-pmf-terrifying-questions.md |
+| [[sequoia-pmf-archetypes]] | Sequoia Arc PMF primary framework: 3 archetypes (Hair on Fire, Hard Fact, Future Vision) based on customer-problem relationship, with case studies (Wiz, Rippling, Square, HubSpot, Nvidia, OpenAI) | sequoia-pmf-archetypes.md |
 
 ## Outputs
 
@@ -65,6 +67,8 @@ _Last updated: 2026-04-07 — 37 pages total_
 | [[financial-model]] | Complete interactive HTML financial model simulator: unit economics, OpEx, P&L, KPIs, and cap table based on V4 canonical data | 2026-04-07 |
 | [[business-plan-it]] | Business plan completo in italiano (v1.0): 12 sezioni + 4 appendici, P&L Anno 1–5 (3 scenari), OKR, hiring plan, analisi rischi, cap table, scheda bandi | 2026-04-07 |
 | [[invitalia-application-draft]] | Testi pronti per il copia-incolla sul portale Invitalia (Capo II): 8 sezioni strutturate sotto i limiti caratteri, inclusa analisi dei competitor e impatto ambientale. | 2026-04-07 |
+| [[pmf-terrifying-questions-local]] | Local × Sequoia PMF: brutally honest self-assessment against the 4 terrifying questions, with scorecard, DoorDash parallel, action items | 2026-04-08 |
+| [[pmf-archetypes-local]] | Local × Sequoia PMF: archetype classification (Hard Fact), operating implications, Square parallel, archetype trajectory mapping | 2026-04-08 |
 
 ## Concepts (continued)
 

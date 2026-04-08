@@ -5,6 +5,26 @@ Parse recent entries with: `grep "^## \[" wiki/log.md | tail -10`
 
 ---
 
+## [2026-04-08] ingest + query | Sequoia Arc PMF Framework — Three Archetypes
+
+Scraped Sequoia's "The Arc Product-Market Fit Framework" (https://sequoiacap.com/article/pmf-framework/). Saved raw to `raw/sequoia-pmf-archetypes.md`. Created source page [[sequoia-pmf-archetypes]] documenting 3 PMF archetypes (Hair on Fire, Hard Fact, Future Vision) with 6 case studies (Wiz, Rippling, Square, HubSpot, Nvidia, OpenAI).
+
+Generated output [[pmf-archetypes-local]]: classified Local as a **Hard Fact** company. Key operating implications mapped: educate-then-capture GTM via Poke Musse epiphany + ambassador distribution; greenfield advantage confirmed (no competition in Tier 3/4); explicit Square parallel (Sequoia's own Hard Fact exemplar). Mapped archetype trajectory: Hard Fact (food, now) → Hair on Fire (general commerce, Phase 2) → Future Vision (on-chain $LOCAL OS, Phase 3). Open question: should Local coin a category term (like HubSpot's "inbound marketing")?
+
+Pages touched: [[sequoia-pmf-archetypes]], [[pmf-archetypes-local]], [[INDEX]], [[log]]
+
+---
+
+## [2026-04-08] ingest + query | Sequoia Arc PMF — Terrifying Questions Framework
+
+Scraped Sequoia's "The Arc PMF Terrifying Questions Framework" article (https://sequoiacap.com/article/pmf-framework-2/). Saved raw to `raw/sequoia-pmf-terrifying-questions.md`. Created source page [[sequoia-pmf-terrifying-questions]] documenting the 4 terrifying questions with case studies (Nubank, DoorDash, Dropbox, Square/Block, Robinhood).
+
+Generated output [[pmf-terrifying-questions-local]]: brutally honest self-assessment of Local against all 4 questions. Scorecard: Q1 (right to exist) = ✅ resolved, Q2 (problem validation) = ✅ mostly resolved (N=1 limitation), Q3 (behavior change) = 🟡 in progress (missing cohort data), Q4 (value exchange) = 🟡 in progress (missing multi-venue data). Includes DoorDash-Local parallel, investor narrative, and 14 concrete next-step action items. Key gaps surfaced: solo founder risk, cold outreach data missing, take rate discrepancy unresolved, no V4-canonical Year 1 projection.
+
+Pages touched: [[sequoia-pmf-terrifying-questions]], [[pmf-terrifying-questions-local]], [[INDEX]], [[log]]
+
+---
+
 ## [2026-04-07] query | Invitalia Application Draft (Capo II)
 
 Generated `outputs/invitalia.md` containing pre-written, copy-paste ready text for the Invitalia "ON - Oltre Nuove imprese a tasso zero" portal. Mapped the Local business plan to specific portal sections: Value Proposition, Market Analysis, Growth Strategy, and Key Resources. Tailored the "Soluzioni Innovative" section into three blocks of <2,000 characters each to match the portal's UI, including specific arguments for "Zero-Rider" environmental impact (no dedicated fleet = zero added emissions) and social innovation (digital inclusion of small-town SMEs).
