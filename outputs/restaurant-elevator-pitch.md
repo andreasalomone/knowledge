@@ -19,7 +19,7 @@ Three versions: 30-second cold approach, 2-minute full pitch, written leave-behi
 >
 > Un ristorante a Recco — poke, 10.000 abitanti — è passato da 27€ di incasso giornaliero a 150€ in tre mesi. Zero spesa in pubblicità. Ha portato i suoi clienti, l'app li ha tenuti.
 >
-> In cinque minuti ti creo il menu da Instagram e sei online. Vuoi vedere?"
+> In cinque minuti ti creo il menu e sei online. Vuoi vedere?"
 
 **Why it works:** Opens with their number (what they're paying now), not ours. Gives one concrete proof point before asking for anything. The close is a demo offer, not a commitment.
 
@@ -59,8 +59,8 @@ Ciao [Nome],
 
 Ti lascio due numeri:
 
-  JustEat:  30% di commissione
-  Local:     5% di commissione
+  JustEat:  30% di commissione + costi nascosti
+  Local:     5% di commissione. punto.
 
 Su 300 ordini/mese a 25€:
   JustEat ti costa  →  ~2.250€/mese

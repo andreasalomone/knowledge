@@ -18,8 +18,8 @@ Supported the product team from idea to PMF, applying DeFi expertise to a propri
 Led strategic, marketing, communications, and product efforts for one of Italy's top emerging startups.
 - Led a board-level pivot from digital art gallery → institutional player (tech advisory + development) → 10x revenue increase.
 - Launched the world's first two NFT projects in collaboration with national governments (Italy and Jordan), with IRL events in Milan and at Petra.
-- Grew the company to Italy's #1 NFT brand in one year: 1,000+ articles/brand mentions, 20+ IRL events, 3.5M€ raised from national and international investors.
-- Built an organic growth engine: 5,000+ individual leads, 100+ B2B leads.
+- Grew the company to Italy's #1 NFT brand within the first 12 months (of a 3-year CMO tenure): 1,000+ articles/brand mentions, 20+ IRL events, 3.5M€ raised from national and international investors.
+- Designed zero-CAC acquisition architectures from scratch: 5,000+ B2C leads, 100+ B2B leads, no paid budget.
 - Sold out a historic NFT collection with the Italian Ministry of Arts and Culture in under two months (100k Twitter followers, 20k Discord members before mint).
 - Coordinated Bulgari's web3 debut (Magnifica Christmas campaign) and Adidas Originals 2022 European Brand Campaign (IRL activations across Europe, 120M social impressions — highest-graded Adidas EU campaign of the decade per customer surveys).
 - **Project Manager @ adidas (Jul 2022 – Sep 2022):** PM for the CryptoArt component of the adidas Originals 50-year European campaign ("made Originals"), coordinating young artists to remix the brand's history and future.
@@ -69,7 +69,8 @@ Honors: Dean's List (2016, 2017, 2018); Sigma Beta Delta Honor Business Society;
 ## Relevance to Local
 
 This resume is the primary sourcing document for [[andrea-salomone]]. Key connections:
-- Deep DeFi and tokenomics experience → credibility for [[local-credits]] on-chain migration (Phase 3, Solana SPL).
-- Organic growth engine pattern at Reasoned Art → design precedent for [[ambassador-program]] and [[referral-system]].
-- Reasoned Art raise (3.5M€) and institutional client list → investor credibility in [[investor-pitch-sequoia]] Team slide.
-- Italian SME market knowledge → market thesis for [[target-market]].
+- Deep DeFi and tokenomics experience → applied Metaverse value distribution logic to physical commerce; credibility for [[local-credits]] mathematical engine and Phase 3 on-chain migration (Solana SPL).
+- Zero-CAC acquisition architecture at Reasoned Art (5,000+ B2C, 100+ B2B leads from zero) → design precedent for [[ambassador-program]] and [[referral-system]].
+- Reasoned Art raise (3.5M€) + institutional partners (adidas, Bulgari, Invesco, CA/Amundi) → investor credibility hooks for [[investor-pitch-sequoia]] Team slide.
+- Personal CEO experience operating for 30+ Italian SMEs → field credibility with Local's target merchants; market thesis for [[target-market]].
+- Rare combination of institutional financial solidity + SME field operator → the "execution guarantee" narrative frame for investors.

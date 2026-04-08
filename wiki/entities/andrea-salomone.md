@@ -25,9 +25,11 @@ Andrea's background is unusually well-matched to Local's design:
 
 **Web3 + tokenomics expertise** — As a DeFi practitioner since 2020 (LPing, liquid staking, airdrop farming, Solana, EVM L2s, tokenomics design), he designed [[local-credits]] as a legally-safe closed-loop loyalty system with a credible Phase 3 on-chain migration path (Solana SPL). The on-chain roadmap is not aspiration — it is engineered by someone who operates on-chain daily.
 
-**Viral growth by design** — At Reasoned Art, he built an organic growth engine from scratch that generated 5,000+ individual leads and 100+ B2B leads with no paid acquisition budget. The same logic underlies Local's [[ambassador-program]] (1% of merchant revenue forever) and [[referral-system]] (0.6%/0.3% L1/L2 forever): convert users into perpetually incentivized distribution nodes.
+**Zero-CAC acquisition architect** — Over 3 years as CMO at Reasoned Art (Italy's #1 NFT brand within the first 12 months), he designed zero-CAC acquisition architectures from scratch: 5,000+ B2C leads and 100+ B2B leads with zero paid budget. The same structural logic underlies Local's [[ambassador-program]] (1% of merchant revenue forever) and [[referral-system]] (0.6%/0.3% L1/L2 forever): convert users into perpetually incentivized distribution nodes rather than buying attention.
 
-**Italian market depth** — He founded his own digital marketing agency serving Italian SMEs (30+ clients), and led Italy's #1 NFT brand. He understands Italian business culture, the digitalisation gap in small-town merchants, and how to reach them — the precise insight behind [[target-market]] (Tier 3/4 towns).
+**Italian market depth + field operator** — He personally ran a digital marketing agency as CEO for 30+ Italian SMEs — not as an advisor, but as the operator handling onboarding through daily operations. He understands the digitalisation gap, the trust dynamics, and the real decision-making of small-town Italian merchants. This is the field insight behind [[target-market]] (Tier 3/4 towns) that no slide deck can fake.
+
+**Tokenomics expertise applied to the physical economy** — As a tokenomics expert, he translated the value distribution logic of Metaverse economies into Local's physical commerce layer: the [[local-credits]] mathematical engine ($LOCAL) was architected specifically to remain economically sound at scale, with community reward pools capped as a fixed percentage of GMV and redemption dynamics that are self-liquidating by design.
 
 **B2B distribution & Institutional network** — He has an exceptional track record of driving and coordinating top-tier institutional partnerships. As a Project Manager, he led the CryptoArt component for adidas Originals' 50-year European campaign ("made Originals") and orchestrated Bulgari's technical and business debut into Web3. Furthermore, his authority in the tech space has made him a featured public speaker for major traditional financial institutions, presenting to A-rated investors at Invesco US ("Profumo di Metaverso" roadshow) and Gruppo Crédit Agricole & Amundi. This network and credibility are immense assets when approaching investors or scaling high-level B2B sales.
 
@@ -42,6 +44,10 @@ Andrea's background is unusually well-matched to Local's design:
 | Chief Marketing Officer | Reasoned Art | Jan. 2021–Jan. 2024 | Italy's #1 NFT brand in 1 year; 3.5M€ raised |
 | CEO | The Italian Digital Agency | 2020–2022 | 30+ SME clients; first client +70% annual revenue |
 | Marketing Manager | Orbit Interactive | 2019–2020 | 200k app downloads in a single day (Trump Lincoln Memorial campaign) |
+
+## Investor Narrative Frame
+
+Andrea's profile represents a rare combination that investors find hard to replicate: **institutional financial solidity** (Finance BA, Dean's List, public speaker for Invesco and Crédit Agricole/Amundi, 3.5M€ raise) paired with **authentic field experience** (personally operated a digital agency for 30+ Italian SMEs as CEO). The former gives credibility with sophisticated capital; the latter gives credibility with the small-town restaurant owners Local needs to convert. This dual standing — trusted by A-rated investors and by Italian SMEs alike — is the execution guarantee behind Local.
 
 ## Investor Narrative Hooks
 
