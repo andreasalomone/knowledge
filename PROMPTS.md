@@ -27,7 +27,7 @@ When done, give me a summary of what was added and any contradictions found.
 ## QUERY — Standard question
 
 ```
-Question: <your question about Local>
+Question: <your question about the project>
 
 Search the wiki (start with INDEX.md), read relevant pages, and give me a sourced answer.
 If the answer is non-trivial, save it as a page in outputs/ and add it to INDEX.md.
@@ -55,6 +55,13 @@ Append a lint entry to wiki/log.md.
 List all wiki pages that have no inbound links from other wiki pages.
 ```
 
+## SESSION START — Re-orient
+
+```
+Show me the last 5 entries from wiki/log.md.
+Briefly summarize where I left off and what's open.
+```
+
 ## EXPORT — Slide deck (Marp)
 
 ```
@@ -66,5 +73,6 @@ Save to outputs/<slug>.md with Marp frontmatter.
 
 ```
 The following convention has been working well / breaking down: <describe it>.
-Update CLAUDE.md to reflect this. Show me the diff before writing.
+Update CLAUDE.md to reflect this. Also append an entry to CHANGELOG.md describing what changed and why.
+Show me the diff before writing.
 ```

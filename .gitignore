@@ -2,6 +2,10 @@
 *.swp
 .gstack/
 
+# Content is local-only by default. Structure is preserved via .gitkeep.
+# Remove these rules if you want to commit a project's content (e.g., for backup
+# or for cases where the wiki itself is the deliverable).
+
 outputs/**
 !outputs/**/
 !outputs/**/.gitkeep
@@ -13,3 +17,5 @@ raw/**
 wiki/**
 !wiki/**/
 !wiki/**/.gitkeep
+!wiki/INDEX.md
+!wiki/log.md
